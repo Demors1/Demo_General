@@ -1,291 +1,775 @@
 <!DOCTYPE html>
 <html lang="es">
+
+<div id="mindx-widget-bb788ea8"></div>
+
+<script src="https://mindx.work/embed-chat/mindx-chat.js"></script>
+
+<script>
+  window.MindxChatWidget.render({
+    id: 'mindx-widget-bb788ea8',
+    widgetId: 'bb788ea8-6807-4a99-90c1-99a31cd2f4e7',
+    content: 'widget',
+    initialMessage: '👋 ¡Hola! Bienvenido al canal de atención.',
+    isOpen: false
+  });
+</script>
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SaludVida HIS - Simulación</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AXD | Integrador tecnológico: omnicanalidad, IA gobernada y networking</title>
+<meta name="description" content="Integrador tecnológico con 60 años en Colombia: contact center en la nube (Zoom, Five9), IA gobernada MindX y redes LAN/WLAN con HPE Aruba Networking.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.axd.com.co/">
+<link rel="alternate" hreflang="es" href="https://www.axd.com.co/">
+<link rel="alternate" hreflang="x-default" href="https://www.axd.com.co/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AXD">
+<meta property="og:locale" content="es_CO">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://www.axd.com.co/">
+<meta property="og:title" content="AXD | Integrador tecnológico: omnicanalidad, IA gobernada y networking">
+<meta property="og:description" content="Integrador tecnológico con 60 años en Colombia: contact center en la nube (Zoom, Five9), IA gobernada MindX y redes LAN/WLAN con HPE Aruba Networking.">
+<meta property="og:image" content="https://www.axd.com.co/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AXD | Integrador tecnológico">
+<meta name="twitter:description" content="Integrador tecnológico con 60 años en Colombia: contact center en la nube (Zoom, Five9), IA gobernada MindX y redes LAN/WLAN con HPE Aruba Networking.">
+<meta name="twitter:image" content="https://www.axd.com.co/og-image.png">
+<meta name="theme-color" content="#17233d">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="fonts/red-hat-display-500-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-sans-400-600-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{--azul:#0B2A5B;--azul2:#14397A;--azul3:#1F55B5;--claro:#EAF0FA;--borde:#D5DEEE;--txt:#1B2433;--gris:#6B7790;--ok:#1E8E5A;--warn:#C27A0E;--err:#C0392B}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Segoe UI',Roboto,Arial,sans-serif;background:#fff;color:var(--txt);font-size:14px}
-button{font:inherit;cursor:pointer}
-.sim{background:#FFF6D6;color:#6b5200;text-align:center;font-size:12px;padding:4px;border-bottom:1px solid #ecd98a}
-/* login */
-#login{min-height:calc(100vh - 26px);display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#fff 50%,var(--claro))}
-.lbox{width:380px;border:1px solid var(--borde);border-radius:10px;box-shadow:0 8px 30px rgba(11,42,91,.12);overflow:hidden;background:#fff}
-.lbox .top{background:var(--azul);color:#fff;padding:26px;text-align:center}
-.lbox .top h1{font-size:22px;letter-spacing:.5px}.lbox .top p{font-size:12px;opacity:.8;margin-top:4px}
-.lbox form{padding:24px}
-label{display:block;font-size:12px;font-weight:600;color:var(--azul);margin:10px 0 4px}
-input,select,textarea{width:100%;padding:8px 10px;border:1px solid var(--borde);border-radius:6px;font:inherit;background:#fff}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--azul3);border-color:var(--azul3)}
-.btn{background:var(--azul);color:#fff;border:0;padding:8px 16px;border-radius:6px;font-weight:600}
-.btn:hover{background:var(--azul3)}
-.btn.sec{background:#fff;color:var(--azul);border:1px solid var(--azul)}
-.btn.sec:hover{background:var(--claro)}
-.btn.sm{padding:4px 10px;font-size:12px}
-.btn.red{background:var(--err)}
-.full{width:100%;margin-top:18px;padding:10px}
-/* app */
-#app{display:none;height:100vh}
-#app.on{display:flex}
-aside{width:230px;background:var(--azul);color:#fff;display:flex;flex-direction:column;flex-shrink:0}
-aside .brand{padding:18px;font-weight:700;font-size:18px;border-bottom:1px solid rgba(255,255,255,.12)}
-aside .brand small{display:block;font-weight:400;font-size:11px;opacity:.7}
-aside nav{flex:1;overflow:auto;padding:8px 0}
-aside a{display:flex;gap:10px;align-items:center;padding:11px 18px;color:#cdd9f0;text-decoration:none;cursor:pointer;border-left:3px solid transparent}
-aside a:hover{background:var(--azul2);color:#fff}
-aside a.act{background:var(--azul2);color:#fff;border-left-color:#7FB0FF}
-aside .user{padding:14px 18px;border-top:1px solid rgba(255,255,255,.12);font-size:12px}
-main{flex:1;display:flex;flex-direction:column;min-width:0}
-header{background:#fff;border-bottom:2px solid var(--azul);padding:10px 22px;display:flex;align-items:center;gap:16px}
-header h2{color:var(--azul);font-size:18px;flex:1}
-.pctx{background:var(--claro);border:1px solid var(--borde);border-radius:20px;padding:5px 14px;font-size:12px;color:var(--azul);font-weight:600}
-#content{flex:1;overflow:auto;padding:22px;background:#fff}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:20px}
-.card{border:1px solid var(--borde);border-radius:8px;padding:16px;background:#fff}
-.card .n{font-size:28px;font-weight:700;color:var(--azul)}
-.card .l{color:var(--gris);font-size:12px;margin-top:2px}
-.panel{border:1px solid var(--borde);border-radius:8px;margin-bottom:18px;overflow:hidden}
-.panel>h3{background:var(--azul);color:#fff;padding:9px 14px;font-size:13px;display:flex;justify-content:space-between;align-items:center}
-.panel .body{padding:14px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-@media(max-width:900px){.grid2{grid-template-columns:1fr}aside{width:70px}aside .brand small,aside a span.t,aside .user{display:none}}
-table{width:100%;border-collapse:collapse}
-th{background:var(--claro);color:var(--azul);text-align:left;padding:8px 10px;font-size:12px;border-bottom:1px solid var(--borde)}
-td{padding:8px 10px;border-bottom:1px solid #EEF2F9;vertical-align:top}
-tr:hover td{background:#F7F9FD}
-.badge{display:inline-block;padding:2px 9px;border-radius:12px;font-size:11px;font-weight:600}
-.b-ok{background:#DDF3E8;color:var(--ok)}.b-warn{background:#FCEBCB;color:var(--warn)}.b-err{background:#F9DAD6;color:var(--err)}.b-info{background:#DCE8FB;color:var(--azul3)}.b-gray{background:#E8ECF3;color:var(--gris)}
-.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 10px}
-.kv b{color:var(--azul);font-weight:600}
-.toolbar{display:flex;gap:10px;margin-bottom:14px;align-items:center;flex-wrap:wrap}
-.toolbar input{max-width:320px}
-.vit{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
-.vit div{background:var(--claro);border-radius:6px;padding:10px;text-align:center}
-.vit b{display:block;font-size:18px;color:var(--azul)}.vit span{font-size:11px;color:var(--gris)}
-.evo{border-left:3px solid var(--azul3);padding:6px 12px;margin-bottom:12px;background:#FAFBFE}
-.evo small{color:var(--gris)}
-.modalbg{position:fixed;inset:0;background:rgba(11,42,91,.45);display:none;align-items:center;justify-content:center;z-index:50}
-.modalbg.on{display:flex}
-.modal{background:#fff;border-radius:10px;width:480px;max-width:94vw;max-height:90vh;overflow:auto}
-.modal h3{background:var(--azul);color:#fff;padding:12px 18px}
-.modal .mb{padding:16px 18px}
-.modal .ft{padding:12px 18px;border-top:1px solid var(--borde);display:flex;justify-content:flex-end;gap:8px}
-#toast{position:fixed;bottom:22px;right:22px;background:var(--azul);color:#fff;padding:12px 18px;border-radius:8px;display:none;z-index:99;box-shadow:0 4px 16px rgba(0,0,0,.25)}
-.empty{color:var(--gris);text-align:center;padding:20px}
+/* Fuentes auto-alojadas (sin Google Fonts por CDN), variables: un archivo por familia, estilo y subconjunto (latin, latin-ext) */
+@font-face{font-family:'IBM Plex Sans';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-italic-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-italic-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/ibm-plex-sans-400-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/ibm-plex-sans-400-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Red Hat Display';font-style:normal;font-weight:500 800;font-display:swap;src:url(fonts/red-hat-display-500-800-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Red Hat Display';font-style:normal;font-weight:500 800;font-display:swap;src:url(fonts/red-hat-display-500-800-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+:root{
+  --bg:#f7f6f2; --surface:#ffffff; --surface-2:#eeece5; --fg:#182238; --muted:#5b6478;
+  --line:#dcd8cc; --navy:#17233d; --navy-2:#1f2d4d; --navy-fg:#f3efe4; --gold:#b8933a; --gold-2:#d4b060; --gold-ink:#7a5e1c;
+  --ok:#2f7d4f; --shadow:0 10px 30px rgba(23,35,61,.10);
+  --display:"Red Hat Display",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1524; --surface:#171f33; --surface-2:#1f2940; --fg:#eef0f5; --muted:#a2abc0;
+  --line:#2c3650; --navy:#0b1020; --navy-2:#141c31; --navy-fg:#f3efe4; --gold:#d4b060; --gold-2:#e6c97e; --gold-ink:#e6c97e;
+  --ok:#5fc08a; --shadow:0 10px 30px rgba(0,0,0,.4); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1524; --surface:#171f33; --surface-2:#1f2940; --fg:#eef0f5; --muted:#a2abc0;
+  --line:#2c3650; --navy:#0b1020; --navy-2:#141c31; --navy-fg:#f3efe4; --gold:#d4b060; --gold-2:#e6c97e; --gold-ink:#e6c97e;
+  --ok:#5fc08a; --shadow:0 10px 30px rgba(0,0,0,.4); color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.12;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:20px}
+.eyebrow{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);font-weight:600}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#1a1405;padding:.5rem 1rem;z-index:100}
+.skip:focus{left:8px;top:8px}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border:1.5px solid var(--gold);background:var(--gold);color:#1a1405;font-family:var(--display);font-weight:700;font-size:.95rem;padding:.75rem 1.2rem;border-radius:6px;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px);background:var(--gold-2)}
+.btn.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--gold)}
+.btn.sm{padding:.5rem .9rem;font-size:.85rem}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.sec{padding-block:4.5rem;border-top:1px solid var(--line)}
+.sec.alt{background:var(--surface)}
+.sec-head{max-width:46rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:800;margin-top:.4rem}
+.sec-head p{color:var(--muted);font-size:1.05rem;margin-top:.7rem}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+@media (max-width:900px){.grid3,.grid2{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.grid4{grid-template-columns:1fr}}
+
+/* NAV */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--navy);color:var(--navy-fg);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;gap:1.5rem;min-height:66px}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo img{height:34px;width:auto;display:block}
+.menu{display:flex;gap:.25rem;margin-left:auto;align-items:center}
+.menu>div{position:relative}
+.menu button,.menu a.top{background:none;border:0;color:var(--navy-fg);font:600 .92rem var(--display);padding:.6rem .8rem;white-space:nowrap;border-radius:6px;cursor:pointer;text-decoration:none;display:inline-flex;gap:.35rem;align-items:center}
+.menu button:hover,.menu a.top:hover{background:rgba(255,255,255,.08)}
+.dd{position:absolute;top:100%;left:0;min-width:280px;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:.5rem;display:none;z-index:50}
+.menu>div:hover .dd,.menu>div:focus-within .dd{display:block}
+.dd a,.dd button{display:flex;flex-direction:column;align-items:flex-start;gap:.1rem;width:100%;text-align:left;padding:.6rem .7rem;border-radius:7px;color:var(--fg);text-decoration:none;background:none;border:0;cursor:pointer;font:inherit}
+.dd a:hover,.dd button:hover{background:var(--surface-2)}
+.dd strong{font-family:var(--display);font-size:.92rem}
+.dd span{font-size:.78rem;color:var(--muted)}
+.nav .cta{margin-left:.5rem;white-space:nowrap}
+.lang{margin-left:.25rem;display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .4rem;font-size:.78rem;letter-spacing:.05em;color:rgba(243,239,228,.6)}
+.lang-btn{background:none;border:1px solid transparent;color:rgba(243,239,228,.6);font:600 .78rem var(--display);padding:.25rem .45rem;border-radius:5px;cursor:pointer;min-width:34px}
+.lang-btn.active{color:#1a1405;background:var(--gold);border-color:var(--gold)}
+.lang-btn:hover:not(.active){color:var(--navy-fg);border-color:rgba(255,255,255,.3)}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.25);color:var(--navy-fg);border-radius:6px;padding:.45rem .6rem;cursor:pointer;font:inherit}
+@media (max-width:1180px){
+  .menu{display:none;position:absolute;top:66px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;border-bottom:1px solid rgba(255,255,255,.1);max-height:calc(100vh - 66px);overflow:auto}
+  .menu.open{display:flex}
+  .menu>div{width:100%}
+  .dd{position:static;display:block;box-shadow:none;margin:.2rem 0 .4rem;min-width:0}
+  .burger{display:inline-block}
+  .lang{margin-left:auto}
+  .nav .cta{margin:.4rem 0 0}
+}
+
+/* HERO */
+.hero{background:var(--navy);color:var(--navy-fg);padding-block:4.5rem 3rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(212,176,96,.22),transparent 65%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .9fr;gap:3rem;align-items:center;position:relative}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.6rem);font-weight:800;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--gold-2)}
+.hero p.lead{font-size:1.12rem;max-width:38rem;margin-top:1.1rem;color:rgba(243,239,228,.85)}
+.hero .acts{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem;align-items:center}
+.hero .btn.ghost{color:var(--navy-fg);border-color:rgba(255,255,255,.3)}
+.hero .acts small{font-size:.8rem;color:rgba(243,239,228,.6);flex-basis:100%}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12);border-radius:12px;overflow:hidden}
+.stats div{background:rgba(255,255,255,.04);padding:1.2rem 1rem}
+.stats b{display:block;font:800 2rem/1 var(--display);color:var(--gold-2);font-variant-numeric:tabular-nums}
+.stats span{font-size:.8rem;color:rgba(243,239,228,.75)}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.stats b{font-size:1.6rem}}
+
+/* LOGO WALL */
+.wall{background:var(--surface);border-bottom:1px solid var(--line);padding-block:1.6rem}
+.wall.inline{background:transparent;border:0;padding-block:.4rem 0}
+.wall.inline .marquee:last-child{margin-bottom:0}
+.wall .wrap{display:flex;justify-content:center;margin-bottom:.9rem}
+.marquee{overflow:hidden;width:100%;margin-bottom:.9rem;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;align-items:center;gap:3.2rem;width:max-content;padding-inline:1.6rem;animation:slide 90s linear infinite}
+.marquee.rev .track{animation-direction:reverse}
+.marquee:hover .track{animation-play-state:paused}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* Sin animacion (ajuste "reducir movimiento" del sistema): los logos se muestran en filas centradas, sin barras de desplazamiento */
+@media (prefers-reduced-motion:reduce){.marquee{overflow:hidden;mask-image:none;-webkit-mask-image:none}.track{animation:none;width:auto;flex-wrap:wrap;justify-content:center;gap:1.2rem 2.6rem;padding:.2rem 0}.marquee .track [data-dup]{display:none}}
+.wall .lbl{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;text-align:center}
+.wall img{height:36px;width:auto;max-width:150px;object-fit:contain;flex:none;border-radius:3px;filter:grayscale(1);opacity:.75;transition:filter .2s,opacity .2s}
+.wall img:hover{filter:none;opacity:1}
+.wall .tx{font:600 .9rem var(--display);color:var(--muted);white-space:nowrap;flex:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .wall img,:root:not([data-theme="light"]) .clients img{filter:grayscale(1) invert(1) brightness(1.4)}}
+:root[data-theme="dark"] .wall img,:root[data-theme="dark"] .clients img{filter:grayscale(1) invert(1) brightness(1.4)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .wall img:hover,:root:not([data-theme="light"]) .clients img:hover{filter:invert(1) brightness(1.3)}}
+:root[data-theme="dark"] .wall img:hover,:root[data-theme="dark"] .clients img:hover{filter:invert(1) brightness(1.3)}
+
+/* SOLUTION BLOCKS */
+.sol-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2.5rem;align-items:end;margin-bottom:2.2rem}
+.sol-head h2{font-size:clamp(1.7rem,3vw,2.5rem);font-weight:800;margin-top:.4rem}
+.sol-head p{color:var(--muted);font-size:1.05rem;max-width:36rem;margin-top:.7rem}
+.partners{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;justify-content:flex-end}
+@media (max-width:900px){.partners{justify-content:flex-start}}
+.partner{border:1px solid var(--line);background:#fff;border-radius:8px;padding:.55rem .9rem;display:flex;align-items:center;gap:.6rem;min-height:52px}
+.partner img{height:24px;width:auto;max-width:120px;object-fit:contain}
+.partner b{font:700 .9rem var(--display);color:#182238;letter-spacing:.01em}
+.partner small{display:block;font:500 .66rem var(--body);color:#5b6478;letter-spacing:.04em;text-transform:uppercase}
+@media (max-width:900px){.sol-head{grid-template-columns:1fr}}
+.offer{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:1.4rem;display:flex;flex-direction:column;gap:.55rem;min-width:0}
+.sec.alt .offer{background:var(--bg)}
+.offer h3{font-size:1.2rem}
+.offer p{color:var(--muted);font-size:.95rem}
+.offer .kpi{font:800 1.7rem/1.1 var(--display);color:var(--gold-ink);margin-top:.3rem;font-variant-numeric:tabular-nums}
+.offer .kpi small{display:block;font:500 .78rem var(--body);color:var(--muted);margin-top:.2rem}
+.offer .foot{margin-top:auto;padding-top:.6rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.block-title{font-size:1.1rem;margin:2.4rem 0 1rem;display:flex;align-items:center;gap:.8rem;color:var(--muted);font-weight:600}
+.block-title::after{content:"";flex:1;height:1px;background:var(--line)}
+.clients{display:flex;gap:1rem;flex-wrap:wrap}
+.client{flex:0 1 180px;min-height:84px;border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;padding:1rem 1.2rem;background:#fff;text-align:center}
+.client img{height:40px;width:auto;max-width:150px;object-fit:contain;filter:grayscale(1);opacity:.8;transition:filter .2s,opacity .2s}
+.client:hover img{filter:none;opacity:1}
+.client span{font-size:.66rem;color:#5b6478;letter-spacing:.08em;text-transform:uppercase}
+.client.pending{border:1px dashed var(--gold)}
+.client.pending span{color:var(--gold-ink)}
+.client b.tx{font:700 .9rem var(--display);color:#182238;line-height:1.2}
+.client.notext{border-style:dashed}
+
+/* CASE CARDS */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media (max-width:900px){.cases{grid-template-columns:1fr}}
+.cc{border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.cc .top{background:var(--navy);color:var(--navy-fg);padding:1.3rem 1.4rem}
+.cc .top .eyebrow{color:var(--gold-2)}
+.cc .top h3{font-size:1.15rem;margin-top:.4rem}
+.cc .top .logo-strip{margin-top:.8rem;background:#fff;border-radius:6px;padding:.4rem .6rem;display:inline-flex;align-items:center}
+.cc .top .logo-strip img{height:26px;width:auto;max-width:150px;object-fit:contain}
+.cc .top .logo-strip b{font:700 .85rem var(--display);color:#182238}
+.cc .body{padding:1.2rem 1.4rem;display:flex;flex-direction:column;gap:.8rem;flex:1}
+.cc .body p{color:var(--muted);font-size:.93rem}
+.cc .kpis{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.cc .kpis div{background:var(--surface-2);border-radius:8px;padding:.6rem .7rem}
+.cc .kpis b{display:block;font:800 1.35rem/1.1 var(--display);color:var(--gold-ink);font-variant-numeric:tabular-nums}
+.cc .kpis span{font-size:.74rem;color:var(--muted)}
+.cc .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+.tag{display:inline-block;font-size:.7rem;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:.15rem .6rem;color:var(--muted)}
+.tag.todo{border-color:var(--gold);color:var(--gold-ink)}
+.quote{border-left:3px solid var(--gold);padding:.5rem 1rem;font-style:italic;font-size:.92rem}
+.quote cite{display:block;font-style:normal;font-size:.76rem;color:var(--muted);margin-top:.3rem}
+
+/* INDUSTRIES */
+.ind{border:1px solid var(--line);border-radius:12px;padding:1.2rem;background:var(--surface);min-width:0;text-decoration:none;display:block;transition:border-color .15s}
+.ind:hover{border-color:var(--gold)}
+.ind h3{font-size:1.05rem;margin-bottom:.35rem}
+.ind p{font-size:.86rem;color:var(--muted)}
+
+/* WHY */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+@media (max-width:900px){.why{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.why{grid-template-columns:1fr}}
+.why div{border-top:3px solid var(--gold);padding-top:1rem}
+.why b{display:block;font:800 1.9rem/1 var(--display);color:var(--fg);font-variant-numeric:tabular-nums;margin-bottom:.4rem}
+.why span{font-size:.92rem;color:var(--muted)}
+.ally{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2.4rem;align-items:center}
+
+/* INSIGHTS */
+.post{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:1.3rem;display:flex;flex-direction:column;gap:.5rem;min-width:0;text-decoration:none}
+.post:hover{border-color:var(--gold)}
+.post h3{font-size:1.05rem}
+.post p{font-size:.88rem;color:var(--muted)}
+.post .meta{font-size:.74rem;color:var(--muted);margin-top:auto;padding-top:.5rem}
+
+/* SUPPORT + LEAD */
+.support .wrap{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.support .wrap>*{min-width:0}
+.support h2,.leadbox h2{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;margin-top:.4rem}
+.support p{color:var(--muted);margin-top:.6rem}
+.support ul{color:var(--muted);padding-left:1.1rem;margin:.6rem 0 1.2rem}
+.leadbox{background:var(--navy);color:var(--navy-fg);border-radius:14px;padding:1.8rem}
+.leadbox p{color:rgba(243,239,228,.8);margin:.5rem 0 1rem}
+.leadbox form{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.leadbox label{display:flex;flex-direction:column;gap:.25rem;font-size:.78rem;color:rgba(243,239,228,.75)}
+.leadbox label.full{grid-column:1/-1}
+.leadbox input,.leadbox select,.leadbox textarea{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);color:var(--navy-fg);border-radius:6px;padding:.6rem .7rem;font:inherit;font-size:.92rem;min-width:0}
+.leadbox select option{color:#111}
+.leadbox .ok{display:none;background:rgba(95,192,138,.15);border:1px solid var(--ok);border-radius:8px;padding:.9rem 1rem;margin-top:.6rem;font-size:.92rem}
+.leadbox .ok.show{display:block}
+.leadbox .trust{font-size:.74rem;color:rgba(243,239,228,.55);margin-top:.8rem}
+.leadbox .trust a{color:rgba(243,239,228,.75)}
+.grecaptcha-badge{visibility:hidden}
+@media (max-width:900px){.support .wrap{grid-template-columns:1fr}.leadbox form{grid-template-columns:1fr}}
+
+/* FOOTER */
+footer{background:var(--navy);color:rgba(243,239,228,.75);padding-block:2.5rem;font-size:.88rem;border-top:1px solid rgba(255,255,255,.08)}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:var(--navy-fg);font-size:.95rem;margin-bottom:.6rem}
+footer a{display:block;text-decoration:none;padding:.15rem 0}
+footer a:hover{color:var(--gold-2)}
+footer .certs{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+footer .certs span{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.2rem .7rem;font-size:.74rem}
+footer .copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:1rem;font-size:.78rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+@media (max-width:900px){footer .wrap{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){footer .wrap{grid-template-columns:1fr}}
+
+/* Tablet (768–1024): dos columnas donde había tres, tipografía intermedia */
+@media (min-width:901px) and (max-width:1100px){
+  .grid3,.cases{grid-template-columns:1fr 1fr}
+  .hero .wrap{grid-template-columns:1fr;gap:2rem}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .support .wrap{grid-template-columns:1fr}
+}
+/* Pantallas táctiles: menús desplegables por toque, no por hover */
+@media (hover:none){
+  .menu>div:hover .dd{display:none}
+  .menu>div.open .dd{display:block}
+  .wall img,.client img{filter:none;opacity:1}
+}
+/* Celular: objetivos táctiles ≥44px, nav compacta */
+@media (max-width:600px){
+  body{font-size:15px}
+  .btn{padding:.85rem 1.2rem;min-height:44px;width:100%;justify-content:center}
+  .btn.sm{width:auto}
+  .hero{padding-block:3rem 2.2rem}
+  .hero .acts{flex-direction:column;align-items:stretch}
+  .stats{grid-template-columns:1fr 1fr}
+  .wall .wrap{gap:1rem 1.4rem}
+  .wall img{height:26px;max-width:110px}
+  .sec{padding-block:3rem}
+  .client{flex:1 1 100%;min-height:80px}
+  .partner{min-height:44px}
+  .cc .kpis{grid-template-columns:1fr 1fr}
+  .dd a,.dd button{padding:.8rem .7rem}
+  footer .copy{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.note{font-size:.78rem;color:var(--muted);margin-top:.5rem;overflow-wrap:anywhere}
+.note a{color:inherit}
 </style>
 </head>
 <body>
 
-<div id="app" class="on">
-  <aside>
-    <div class="brand">SaludVida HIS<small>Gestión clínica y administrativa</small></div>
-    <nav id="nav"></nav>
-    <div class="user"><b>Dra. Laura Martínez</b><br>Medicina General · Reg. 000000</div>
-  </aside>
-  <main>
-    <header><h2 id="titulo"></h2><span class="pctx" id="pctx"></span></header>
-    <div id="content"></div>
-  </main>
-</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.axd.com.co/#org", "name": "AXD S.A.S.", "url": "https://www.axd.com.co", "logo": "https://www.axd.com.co/logos/axd.png", "description": "Integrador tecnológico con 60 años de experiencia: omnicanalidad (Zoom, Five9), MindX IA gobernada (PQRS, cobranzas, MindX ONE) y networking y ciberseguridad (HPE Aruba Networking, ALE, Nokia, Fortinet).", "foundingDate": "1966", "taxID": "901.521.203-2", "telephone": "+57-318-350-6351", "email": "comunicaciones@axd.com.co", "address": {"@type": "PostalAddress", "streetAddress": "Carrera 9 # 115-06, Of. 2005-2006, Edificio Tierra Firme", "addressLocality": "Bogotá", "addressCountry": "CO"}, "areaServed": ["CO", "CL", "MX", "EC", "US"], "sameAs": ["https://www.linkedin.com/company/axd-sas", "https://www.instagram.com/axd.sas", "https://mindxworld.com"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "telephone": "+57-318-350-6351", "email": "presidencia@axd.com.co", "availableLanguage": ["es", "en"]}, {"@type": "ContactPoint", "contactType": "technical support", "telephone": "+57-318-338-7004", "availableLanguage": ["es"]}]}, {"@type": "WebSite", "@id": "https://www.axd.com.co/#site", "url": "https://www.axd.com.co", "name": "AXD", "inLanguage": ["es", "en"], "publisher": {"@id": "https://www.axd.com.co/#org"}}, {"@type": "Service", "name": "Omnicanalidad y contact center en la nube", "provider": {"@id": "https://www.axd.com.co/#org"}, "serviceType": "Cloud contact center (Zoom Contact Center, Zoom Phone, Five9, Verint)", "areaServed": "CO", "url": "https://www.axd.com.co/#omnicanalidad"}, {"@type": "Service", "name": "MindX · IA Gobernada", "provider": {"@id": "https://www.axd.com.co/#org"}, "serviceType": "Automatización de PQRS, cobranzas y gestión de alarmas de red con agentes de IA", "areaServed": "CO", "url": "https://www.axd.com.co/#mindx"}, {"@type": "Service", "name": "Networking y ciberseguridad", "provider": {"@id": "https://www.axd.com.co/#org"}, "serviceType": "Renovación de redes de campus LAN/WLAN, seguridad de acceso y firewalls (HPE Aruba Networking, ALE, Nokia, Fortinet)", "areaServed": "CO", "url": "https://www.axd.com.co/#networking"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto cuesta automatizar las PQRS con MindX?", "acceptedAnswer": {"@type": "Answer", "text": "Desde COP $10.000 por PQRS procesada, todo incluido: mensajería, IA, procesamiento e integración con los sistemas actuales. Representa más del 70% de ahorro frente a atenderlas con personal propio o con un BPO."}}, {"@type": "Question", "name": "¿Qué resultados da la cobranza automatizada con IA?", "acceptedAnswer": {"@type": "Answer", "text": "Reducción de 30 días o más en los días promedio de cartera, con seguimiento autónomo hasta el pago o el acuerdo de pago. Desde COP $15.000 por proceso de cobro, todo incluido."}}, {"@type": "Question", "name": "¿AXD puede renovar una red de campus sin interrumpir la operación?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Migramos en fases y en ventanas de vacaciones o festivos. En la Pontificia Universidad Javeriana renovamos el core y la distribución del campus en 8 meses, retirando 23 equipos en fin de vida y multiplicando 2,5 veces la capacidad del core."}}]}]}</script>
+<a class="skip" href="#main">Ir al contenido</a>
 
-<div class="modalbg" id="mbg"><div class="modal"><h3 id="mt"></h3><div class="mb" id="mb"></div><div class="ft" id="mf"></div></div></div>
-<div id="toast"></div>
+<!-- NAV -->
+<nav class="nav" aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="AXD inicio"><img src="logos/axd.png" alt="AXD" width="202" height="102" fetchpriority="high"></a>
+    <div class="lang" role="group" aria-label="Idioma"><button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button><span aria-hidden="true">·</span><button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button></div>
+    <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menú</button>
+    <div class="menu" id="menu">
+      <div>
+        <button type="button" aria-haspopup="true">Soluciones ▾</button>
+        <div class="dd">
+          <a href="#omnicanalidad"><strong>Omnicanalidad</strong><span>Zoom · Five9 — contact center y colaboración en la nube</span></a>
+          <a href="#mindx"><strong>MindX · IA Gobernada</strong><span>PQRS · Cobranzas · MindX ONE · mindxworld.com</span></a>
+          <a href="#networking"><strong>Networking y ciberseguridad</strong><span>HPE Aruba · ALE · Nokia</span></a>
+          <a href="#industrias"><strong>Por industria</strong><span>Educación, salud, financiero, gobierno, energía, telcos</span></a>
+        </div>
+      </div>
+      <a class="top" href="#contacto">Servicio técnico</a>
+      <a class="top" href="#casos">Casos de éxito</a>
+      <a class="top" href="#insights">Insights</a>
+      <a class="top" href="#empresa">Empresa</a>
+      <a class="btn sm cta" href="#contacto">Hablar con un experto</a>
+    </div>
+  </div>
+</nav>
 
+<main id="main">
+<!-- HERO -->
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow" style="color:var(--gold-2)">Integrador tecnológico · 60 años · Colombia y Latinoamérica</p>
+      <h1>La red que sostiene su operación, los canales que atienden a sus clientes y la <em>IA gobernada</em> que automatiza sus procesos.</h1>
+      <p class="lead">Lideramos la transformación tecnológica de las organizaciones, convirtiendo conocimiento e innovación en soluciones que generan impacto, competitividad y valor sostenible.</p>
+      <div class="acts">
+        <a class="btn" href="#contacto">Hablar con un experto</a>
+        <a class="btn ghost" href="#casos">Ver resultados de clientes</a>
+        <small>Respuesta en menos de un día hábil · Sin compromiso</small>
+      </div>
+    </div>
+    <div>
+      <div class="stats">
+        <div><b>60</b><span>años construyendo la infraestructura de empresas líderes</span></div>
+        <div><b>20.000</b><span>proyectos ejecutados</span></div>
+        <div><b>Platinum</b><span>partner de HPE Aruba Networking, con ingenieros certificados</span></div>
+        <div><b>5</b><span>mercados: Colombia, Chile, México, Ecuador y Miami</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- LOGO WALL -->
+<section class="wall" aria-label="Clientes de referencia">
+  <div class="wrap"><span class="lbl">Confían en AXD</span></div>
+  <div class="marquee"><div class="track"><img src="logos/ibm.svg" alt="IBM" width="1075" height="401"><img src="logos/ecopetrol.webp" alt="Ecopetrol" width="376" height="120"><img src="logos/javeriana.webp" alt="Pontificia Universidad Javeriana" width="171" height="67"><img src="logos/externado.svg" alt="Universidad Externado de Colombia" width="292" height="85"><img src="logos/udea.webp" alt="Universidad de Antioquia" width="450" height="112"><img src="logos/sabana.svg" alt="Universidad de La Sabana" width="202" height="57"><img src="logos/uninorte.webp" alt="Universidad del Norte" width="447" height="120"><img src="logos/occidente.webp" alt="Banco de Occidente" width="337" height="120"><img src="logos/itau.webp" alt="Itaú" width="120" height="120"><img src="logos/bbva.webp" alt="BBVA" width="400" height="120"><img src="logos/popular.webp" alt="Banco Popular" width="450" height="78"><img src="logos/porvenir.webp" alt="Porvenir" width="136" height="120"><img src="logos/atento.webp" alt="Atento" width="450" height="94"><img src="logos/etb.webp" alt="ETB" width="157" height="120"><img src="logos/cirion.svg" alt="Cirion Technologies" width="256" height="90"><img src="logos/telefonica.webp" alt="Telefónica" width="450" height="108"><img src="logos/crepes.webp" alt="Crepes & Waffles" width="376" height="34"><img src="logos/univalle.webp" alt="Universidad del Valle" width="84" height="120"><img src="logos/utp.webp" alt="Universidad Tecnológica de Pereira" width="120" height="120"><img src="logos/fsfb.svg" alt="Fundación Santa Fe de Bogotá" width="184" height="60"><img src="logos/indumil.webp" alt="Indumil" width="389" height="120"><img src="logos/distoyota.webp" alt="Distoyota" width="336" height="120"><img src="logos/ibm.svg" alt="IBM" width="1075" height="401"><img src="logos/ecopetrol.webp" alt="Ecopetrol" width="376" height="120"><img src="logos/javeriana.webp" alt="Pontificia Universidad Javeriana" width="171" height="67"><img src="logos/externado.svg" alt="Universidad Externado de Colombia" width="292" height="85"><img src="logos/udea.webp" alt="Universidad de Antioquia" width="450" height="112"><img src="logos/sabana.svg" alt="Universidad de La Sabana" width="202" height="57"><img src="logos/uninorte.webp" alt="Universidad del Norte" width="447" height="120"><img src="logos/occidente.webp" alt="Banco de Occidente" width="337" height="120"><img src="logos/itau.webp" alt="Itaú" width="120" height="120"><img src="logos/bbva.webp" alt="BBVA" width="400" height="120"><img src="logos/popular.webp" alt="Banco Popular" width="450" height="78"><img src="logos/porvenir.webp" alt="Porvenir" width="136" height="120"><img src="logos/atento.webp" alt="Atento" width="450" height="94"><img src="logos/etb.webp" alt="ETB" width="157" height="120"><img src="logos/cirion.svg" alt="Cirion Technologies" width="256" height="90"><img src="logos/telefonica.webp" alt="Telefónica" width="450" height="108"><img src="logos/crepes.webp" alt="Crepes & Waffles" width="376" height="34"><img src="logos/univalle.webp" alt="Universidad del Valle" width="84" height="120"><img src="logos/utp.webp" alt="Universidad Tecnológica de Pereira" width="120" height="120"><img src="logos/fsfb.svg" alt="Fundación Santa Fe de Bogotá" width="184" height="60"><img src="logos/indumil.webp" alt="Indumil" width="389" height="120"><img src="logos/distoyota.webp" alt="Distoyota" width="336" height="120"></div></div>
+  <div class="marquee rev"><div class="track"><img src="logos/congreso.webp" alt="Congreso de la República" width="409" height="120"><img src="logos/csj.webp" alt="Consejo Superior de la Judicatura" width="414" height="119"><span class="tx">Secretaría de Hacienda de Bogotá</span><img src="logos/udistrital.webp" alt="Universidad Distrital" width="124" height="120"><img src="logos/epm.webp" alt="EPM" width="240" height="120"><img src="logos/incauca.svg" alt="Incauca" width="787" height="153"><img src="logos/riopaila.webp" alt="Riopaila Castilla" width="396" height="80"><img src="logos/providencia.webp" alt="Ingenio Providencia" width="318" height="74"><img src="logos/pichichi.svg" alt="Ingenio Pichichí" width="937" height="403"><img src="logos/harinera.webp" alt="Harinera del Valle" width="372" height="76"><img src="logos/cerrejon.svg" alt="Cerrejón" width="86" height="35"><img src="logos/bogotaplaza.webp" alt="Hotel Bogotá Plaza" width="156" height="120"><img src="logos/cosmos100.webp" alt="Hotel Cosmos 100" width="402" height="120"><img src="logos/neumologica.webp" alt="Fundación Neumológica Colombiana" width="194" height="85"><img src="logos/almamater.webp" alt="Hospital Alma Máter de Antioquia" width="350" height="79"><img src="logos/envigado.webp" alt="Municipio de Envigado" width="100" height="120"><img src="logos/serenadelmar.webp" alt="Hospital Serena del Mar" width="396" height="118"><img src="logos/metrosalud.webp" alt="Metrosalud" width="235" height="120"><img src="logos/banrep.webp" alt="Banco de la República" width="120" height="120"><img src="logos/puertobaq.webp" alt="Puerto de Barranquilla" width="340" height="120"><img src="logos/sprbun.webp" alt="Sociedad Portuaria de Buenaventura" width="257" height="66"><img src="logos/pazdelrio.webp" alt="Acerías Paz del Río" width="221" height="54"><img src="logos/congreso.webp" alt="Congreso de la República" width="409" height="120"><img src="logos/csj.webp" alt="Consejo Superior de la Judicatura" width="414" height="119"><span class="tx">Secretaría de Hacienda de Bogotá</span><img src="logos/udistrital.webp" alt="Universidad Distrital" width="124" height="120"><img src="logos/epm.webp" alt="EPM" width="240" height="120"><img src="logos/incauca.svg" alt="Incauca" width="787" height="153"><img src="logos/riopaila.webp" alt="Riopaila Castilla" width="396" height="80"><img src="logos/providencia.webp" alt="Ingenio Providencia" width="318" height="74"><img src="logos/pichichi.svg" alt="Ingenio Pichichí" width="937" height="403"><img src="logos/harinera.webp" alt="Harinera del Valle" width="372" height="76"><img src="logos/cerrejon.svg" alt="Cerrejón" width="86" height="35"><img src="logos/bogotaplaza.webp" alt="Hotel Bogotá Plaza" width="156" height="120"><img src="logos/cosmos100.webp" alt="Hotel Cosmos 100" width="402" height="120"><img src="logos/neumologica.webp" alt="Fundación Neumológica Colombiana" width="194" height="85"><img src="logos/almamater.webp" alt="Hospital Alma Máter de Antioquia" width="350" height="79"><img src="logos/envigado.webp" alt="Municipio de Envigado" width="100" height="120"><img src="logos/serenadelmar.webp" alt="Hospital Serena del Mar" width="396" height="118"><img src="logos/metrosalud.webp" alt="Metrosalud" width="235" height="120"><img src="logos/banrep.webp" alt="Banco de la República" width="120" height="120"><img src="logos/puertobaq.webp" alt="Puerto de Barranquilla" width="340" height="120"><img src="logos/sprbun.webp" alt="Sociedad Portuaria de Buenaventura" width="257" height="66"><img src="logos/pazdelrio.webp" alt="Acerías Paz del Río" width="221" height="54"></div></div>
+</section>
+
+<!-- OMNICANALIDAD -->
+<section class="sec" id="omnicanalidad">
+  <div class="wrap">
+    <div class="sol-head">
+      <div>
+        <p class="eyebrow">Solución 01 · Omnicanalidad</p>
+        <h2>Atienda a sus clientes en cualquier canal, desde una sola plataforma</h2>
+        <p>Voz, chat, WhatsApp, correo y video con analítica e IA incorporada. Diseñamos, migramos y operamos contact centers en la nube para organizaciones que no pueden dejar de atender.</p>
+      </div>
+      <div class="partners">
+        <div class="partner"><img src="logos/zoom.svg" alt="Zoom" width="1000" height="225"><small>Contact Center · Phone · Workplace</small></div>
+        <div class="partner"><img src="logos/five9.svg" alt="Five9" width="100" height="53"><small>Intelligent CX Platform</small></div>
+        <div class="partner"><img src="logos/verint.webp" alt="Verint" width="450" height="78"><small>Workforce · Analytics</small></div>
+        <div class="partner"><img src="logos/khomp.svg" alt="Khomp" width="145" height="44"><small>Gateways · SBC</small></div>
+        <div class="partner"><img src="logos/ale.webp" alt="Alcatel-Lucent Enterprise" width="382" height="83"><small>Rainbow · Comunicaciones</small></div>
+        <div class="partner"><img src="logos/ipc.webp" alt="IPC" width="120" height="120"><small>Mesas de dinero · Trading floor</small></div>
+      </div>
+    </div>
+    <div class="grid3">
+      <div class="offer">
+        <span class="eyebrow">Zoom Contact Center</span>
+        <h3>Contact center nativo en video y voz</h3>
+        <p>Una sola experiencia para agentes y clientes, con enrutamiento inteligente, AI Companion y Zoom Phone integrado. Ideal para servicio al cliente, admisiones y mesas de ayuda.</p>
+        <div class="foot"><a class="btn ghost sm" href="#contacto">Hablar con un especialista</a></div>
+      </div>
+      <div class="offer">
+        <span class="eyebrow">Five9</span>
+        <h3>Operaciones de alto volumen</h3>
+        <p>Marcación inbound/outbound, workforce management y analítica para operaciones de cobranzas, ventas y servicio con cientos de agentes.</p>
+        <div class="foot"><a class="btn ghost sm" href="#contacto">Hablar con un especialista</a></div>
+      </div>
+      <div class="offer">
+        <span class="eyebrow">Servicios AXD</span>
+        <h3>Migración, integración y operación</h3>
+        <p>Diseño de la experiencia, integración con CRM y sistemas core, migración desde plataformas on-premise y soporte local con SLA. Los agentes de MindX se conectan a cualquiera de las dos plataformas.</p>
+        <div class="foot"><a class="btn ghost sm" href="#contacto">Hablar con un especialista</a></div>
+      </div>
+    </div>
+    <h3 class="block-title">Clientes de Omnicanalidad</h3>
+    <section class="wall inline" aria-label="Clientes de Omnicanalidad">
+  <div class="marquee"><div class="track"><img src="logos/ibm.svg" alt="IBM" loading="lazy" width="1075" height="401"><img src="logos/sabana.svg" alt="Universidad de La Sabana" loading="lazy" width="202" height="57"><img src="logos/uninorte.webp" alt="Universidad del Norte" loading="lazy" width="447" height="120"><img src="logos/externado.svg" alt="Universidad Externado de Colombia" loading="lazy" width="292" height="85"><img src="logos/neumologica.webp" alt="Fundación Neumológica Colombiana" loading="lazy" width="194" height="85"><img src="logos/javeriana.webp" alt="Pontificia Universidad Javeriana" loading="lazy" width="171" height="67"><img src="logos/etb.webp" alt="ETB" loading="lazy" width="157" height="120"><img src="logos/indumil.webp" alt="Indumil" loading="lazy" width="389" height="120"><img src="logos/distoyota.webp" alt="Distoyota" loading="lazy" width="336" height="120"><img src="logos/banrep.webp" alt="Banco de la República" loading="lazy" width="120" height="120"><img src="logos/ibm.svg" alt="IBM" loading="lazy" width="1075" height="401"><img src="logos/sabana.svg" alt="Universidad de La Sabana" loading="lazy" width="202" height="57"><img src="logos/uninorte.webp" alt="Universidad del Norte" loading="lazy" width="447" height="120"><img src="logos/externado.svg" alt="Universidad Externado de Colombia" loading="lazy" width="292" height="85"><img src="logos/neumologica.webp" alt="Fundación Neumológica Colombiana" loading="lazy" width="194" height="85"><img src="logos/javeriana.webp" alt="Pontificia Universidad Javeriana" loading="lazy" width="171" height="67"><img src="logos/etb.webp" alt="ETB" loading="lazy" width="157" height="120"><img src="logos/indumil.webp" alt="Indumil" loading="lazy" width="389" height="120"><img src="logos/distoyota.webp" alt="Distoyota" loading="lazy" width="336" height="120"><img src="logos/banrep.webp" alt="Banco de la República" loading="lazy" width="120" height="120"></div></div>
+  <div class="marquee rev"><div class="track"><img src="logos/fsfb.svg" alt="Fundación Santa Fe de Bogotá" loading="lazy" width="184" height="60"><img src="logos/teamfoods.svg" alt="Alianza Team (Team Foods)" loading="lazy" width="214" height="82"><img src="logos/polar.webp" alt="Alimentos Polar" loading="lazy" width="450" height="51"><img src="logos/coopidrogas.svg" alt="Coopidrogas" loading="lazy" width="240" height="50"><img src="logos/cajamag.webp" alt="Cajamag" loading="lazy" width="296" height="107"><img src="logos/itau.webp" alt="Itaú" loading="lazy" width="120" height="120"><img src="logos/bbva.webp" alt="BBVA" loading="lazy" width="400" height="120"><img src="logos/occidente.webp" alt="Banco de Occidente" loading="lazy" width="337" height="120"><img src="logos/caracol.webp" alt="Caracol Televisión" loading="lazy" width="120" height="120"><img src="logos/rcn.webp" alt="Canal RCN" loading="lazy" width="164" height="120"><img src="logos/fsfb.svg" alt="Fundación Santa Fe de Bogotá" loading="lazy" width="184" height="60"><img src="logos/teamfoods.svg" alt="Alianza Team (Team Foods)" loading="lazy" width="214" height="82"><img src="logos/polar.webp" alt="Alimentos Polar" loading="lazy" width="450" height="51"><img src="logos/coopidrogas.svg" alt="Coopidrogas" loading="lazy" width="240" height="50"><img src="logos/cajamag.webp" alt="Cajamag" loading="lazy" width="296" height="107"><img src="logos/itau.webp" alt="Itaú" loading="lazy" width="120" height="120"><img src="logos/bbva.webp" alt="BBVA" loading="lazy" width="400" height="120"><img src="logos/occidente.webp" alt="Banco de Occidente" loading="lazy" width="337" height="120"><img src="logos/caracol.webp" alt="Caracol Televisión" loading="lazy" width="120" height="120"><img src="logos/rcn.webp" alt="Canal RCN" loading="lazy" width="164" height="120"></div></div>
+</section>
+    </div>
+</section>
+
+<!-- MINDX -->
+<section class="sec alt" id="mindx">
+  <div class="wrap">
+    <div class="sol-head">
+      <div>
+        <p class="eyebrow">Solución 02 · MindX · IA Gobernada</p>
+        <h2>Agentes de IA que automatizan procesos, con una persona en el ciclo</h2>
+        <p>Plataforma low-code de agentes de IA. Cada flujo es un grafo auditable; cada agente tiene su modelo, sus herramientas y su aprobación humana. Usted decide qué se automatiza, qué se aprueba y dónde corren los datos.</p>
+      </div>
+      <div class="partners">
+        <a class="partner" href="https://mindxworld.com" target="_blank" rel="noopener" style="text-decoration:none"><div><b>MindX</b><small>Developed by MindX Corp · Partner AXD · mindxworld.com ↗</small></div></a>
+      </div>
+    </div>
+    <div class="grid3">
+      <div class="offer">
+        <span class="eyebrow">PQRS</span>
+        <h3>Responda cada PQRS a tiempo y gaste menos de un tercio de lo que paga hoy</h3>
+        <p>La IA radica, clasifica, enruta y redacta la respuesta; un experto de su equipo la revisa y aprueba en segundos. Vigilancia automática de los plazos de la Ley 1755, para que ninguna petición venza.</p>
+        <div class="kpi">&gt;70% de ahorro<small>frente a atender las PQRS con personal propio o con un BPO tercerizado</small></div>
+        <div class="kpi" style="font-size:1.25rem">Desde COP $10.000 por PQRS<small>todo incluido: mensajería, IA, procesamiento e integración con sus sistemas actuales</small></div>
+        <div class="foot"><a class="btn sm" href="#contacto" data-line="MindX · IA Gobernada" data-msg="Quiero una demostración de MindX para automatizar PQRS.">Agenda una demo</a></div>
+      </div>
+      <div class="offer">
+        <span class="eyebrow">Cobranzas</span>
+        <h3>Cobre antes, cobre más y deje que la IA haga el seguimiento</h3>
+        <p>El agente contacta al deudor por WhatsApp, voz y correo, negocia dentro de sus políticas y hace seguimiento de forma autónoma hasta que ocurre el pago o se firma un acuerdo. Su equipo solo interviene en los casos que la IA escala.</p>
+        <div class="kpi">−30 días o más<small>de reducción en los días promedio de cartera con automatización basada en IA</small></div>
+        <div class="kpi" style="font-size:1.25rem">Desde COP $15.000 por proceso de cobro<small>todo incluido: mensajería, IA, procesamiento e integración con sus sistemas actuales</small></div>
+        <div class="foot"><a class="btn sm" href="#contacto" data-line="MindX · IA Gobernada" data-msg="Quiero una demostración de MindX para automatizar cobranzas.">Agenda una demo</a></div>
+      </div>
+      <div class="offer">
+        <span class="eyebrow">MindX ONE</span>
+        <h3>Una sola consola para todas las alarmas de su red, de todos los fabricantes</h3>
+        <p>MindX ONE recoge las alarmas de todas las tecnologías y marcas presentes en su red, las deduplica y ejecuta el análisis de causa raíz de forma automática. Menos carga para el equipo de gestión, más tiempo de actividad y mejor desempeño de la red.</p>
+        <div class="kpi">Multifabricante<small>LAN, WLAN, PON, seguridad y servidores en una misma plataforma de gestión de alarmas</small></div>
+        <div class="kpi" style="font-size:1.25rem">RCA automático<small>33.000 eventos diarios reducidos a 2.150 alarmas útiles en un cliente en producción</small></div>
+        <div class="foot"><a class="btn sm" href="#contacto" data-line="MindX · IA Gobernada" data-msg="Quiero una demostración de MindX ONE para la gestión de alarmas de mi red.">Agenda una demo</a></div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:1rem;font-size:.92rem">¿Quiere conocer la plataforma a fondo? Visite <a href="https://mindxworld.com" target="_blank" rel="noopener"><b>mindxworld.com</b></a>, el sitio oficial de MindX: producto, programa de integradores y documentación.</p>
+    <h3 class="block-title">Clientes de MindX</h3>
+    <section class="wall inline" aria-label="Clientes de MindX">
+  <div class="marquee"><div class="track"><img src="logos/externado.svg" alt="Universidad Externado de Colombia" loading="lazy" width="292" height="85"><img src="logos/ecopetrol.webp" alt="Ecopetrol" loading="lazy" width="376" height="120"><img src="logos/fsfb.svg" alt="Fundación Santa Fe de Bogotá" loading="lazy" width="184" height="60"><img src="logos/indumil.webp" alt="Indumil" loading="lazy" width="389" height="120"><img src="logos/externado.svg" alt="Universidad Externado de Colombia" loading="lazy" width="292" height="85"><img src="logos/ecopetrol.webp" alt="Ecopetrol" loading="lazy" width="376" height="120"><img src="logos/fsfb.svg" alt="Fundación Santa Fe de Bogotá" loading="lazy" width="184" height="60"><img src="logos/indumil.webp" alt="Indumil" loading="lazy" width="389" height="120"><img src="logos/externado.svg" alt="Universidad Externado de Colombia" loading="lazy" width="292" height="85"><img src="logos/ecopetrol.webp" alt="Ecopetrol" loading="lazy" width="376" height="120"><img src="logos/fsfb.svg" alt="Fundación Santa Fe de Bogotá" loading="lazy" width="184" height="60"><img src="logos/indumil.webp" alt="Indumil" loading="lazy" width="389" height="120"><img src="logos/externado.svg" alt="Universidad Externado de Colombia" loading="lazy" width="292" height="85"><img src="logos/ecopetrol.webp" alt="Ecopetrol" loading="lazy" width="376" height="120"><img src="logos/fsfb.svg" alt="Fundación Santa Fe de Bogotá" loading="lazy" width="184" height="60"><img src="logos/indumil.webp" alt="Indumil" loading="lazy" width="389" height="120"></div></div>
+  <div class="marquee rev"><div class="track"><img src="logos/idpyba.webp" alt="IDPYBA" loading="lazy" width="450" height="84"><img src="logos/scj.webp" alt="Secretaría de Seguridad de Bogotá" loading="lazy" width="396" height="103"><img src="logos/uninorte.webp" alt="Universidad del Norte" loading="lazy" width="447" height="120"><img src="logos/idpyba.webp" alt="IDPYBA" loading="lazy" width="450" height="84"><img src="logos/scj.webp" alt="Secretaría de Seguridad de Bogotá" loading="lazy" width="396" height="103"><img src="logos/uninorte.webp" alt="Universidad del Norte" loading="lazy" width="447" height="120"><img src="logos/idpyba.webp" alt="IDPYBA" loading="lazy" width="450" height="84"><img src="logos/scj.webp" alt="Secretaría de Seguridad de Bogotá" loading="lazy" width="396" height="103"><img src="logos/uninorte.webp" alt="Universidad del Norte" loading="lazy" width="447" height="120"><img src="logos/idpyba.webp" alt="IDPYBA" loading="lazy" width="450" height="84"><img src="logos/scj.webp" alt="Secretaría de Seguridad de Bogotá" loading="lazy" width="396" height="103"><img src="logos/uninorte.webp" alt="Universidad del Norte" loading="lazy" width="447" height="120"><img src="logos/idpyba.webp" alt="IDPYBA" loading="lazy" width="450" height="84"><img src="logos/scj.webp" alt="Secretaría de Seguridad de Bogotá" loading="lazy" width="396" height="103"><img src="logos/uninorte.webp" alt="Universidad del Norte" loading="lazy" width="447" height="120"></div></div>
+</section>
+    </div>
+</section>
+
+<!-- NETWORKING -->
+<section class="sec" id="networking">
+  <div class="wrap">
+    <div class="sol-head">
+      <div>
+        <p class="eyebrow">Solución 03 · Networking y ciberseguridad</p>
+        <h2>Redes de campus, WLAN y seguridad de acceso que no se detienen</h2>
+        <p>Diseñamos, renovamos y operamos la red de universidades, hospitales, bancos y entidades públicas. Canal Platinum de HPE Aruba Networking con ingenieros certificados y más de cinco décadas de experiencia en Colombia.</p>
+      </div>
+      <div class="partners">
+        <div class="partner"><div><b>HPE Aruba Networking</b><small>Partner Platinum · CX · Central · ClearPass</small></div></div>
+        <div class="partner"><img src="logos/ale.webp" alt="Alcatel-Lucent Enterprise" width="382" height="83"></div>
+        <div class="partner"><img src="logos/nokia.svg" alt="Nokia" width="170" height="40"><small>PON · IP</small></div>
+        <div class="partner"><img src="logos/fortinet.webp" alt="Fortinet" width="450" height="52"><small>Firewall · SD-WAN · Zero Trust</small></div>
+      </div>
+    </div>
+    <div class="grid3">
+      <div class="offer">
+        <span class="eyebrow">Renovación de campus</span>
+        <h3>Core, distribución y acceso sin obsolescencia</h3>
+        <p>Migración de su plataforma actual a Aruba CX con VSX, 100 Gbps en el core, gestión con Aruba Central y NetEdit, y segmentación dinámica con ClearPass.</p>
+        <div class="foot"><a class="btn ghost sm" href="#contacto">Evaluar mi red</a></div>
+      </div>
+      <div class="offer">
+        <span class="eyebrow">WLAN</span>
+        <h3>Wi-Fi 6E para sedes exigentes</h3>
+        <p>Access points Aruba 635/655, banda de 6 GHz, 802.1X con WPA3 y gestión centralizada. Despliegues por fases para no interrumpir el semestre ni la operación.</p>
+        <div class="foot"><a class="btn ghost sm" href="#contacto">Evaluar mi WLAN</a></div>
+      </div>
+      <div class="offer">
+        <span class="eyebrow">Modelos de inversión</span>
+        <h3>CAPEX o servicio hasta 60 meses</h3>
+        <p>Compra, arriendo con opción de compra o Buy &amp; Leaseback de la base instalada. Soporte de fábrica y local a 5 años incluido en el esquema.</p>
+        <div class="foot"><a class="btn ghost sm" href="#contacto">Pedir una propuesta</a></div>
+      </div>
+    </div>
+    <h3 class="block-title">Clientes de Networking</h3>
+    <section class="wall inline" aria-label="Clientes de Networking">
+  <div class="marquee"><div class="track"><img src="logos/javeriana.webp" alt="Pontificia Universidad Javeriana" loading="lazy" width="171" height="67"><img src="logos/udea.webp" alt="Universidad de Antioquia" loading="lazy" width="450" height="112"><img src="logos/univalle.webp" alt="Universidad del Valle" loading="lazy" width="84" height="120"><img src="logos/uninorte.webp" alt="Universidad del Norte" loading="lazy" width="447" height="120"><img src="logos/cerrejon.svg" alt="Cerrejón" loading="lazy" width="86" height="35"><img src="logos/fsfb.svg" alt="Fundación Santa Fe de Bogotá" loading="lazy" width="184" height="60"><img src="logos/etb.webp" alt="ETB" loading="lazy" width="157" height="120"><img src="logos/udistrital.webp" alt="Universidad Distrital" loading="lazy" width="124" height="120"><img src="logos/pazdelrio.webp" alt="Acerías Paz del Río" loading="lazy" width="221" height="54"><img src="logos/javeriana.webp" alt="Pontificia Universidad Javeriana" loading="lazy" width="171" height="67"><img src="logos/udea.webp" alt="Universidad de Antioquia" loading="lazy" width="450" height="112"><img src="logos/univalle.webp" alt="Universidad del Valle" loading="lazy" width="84" height="120"><img src="logos/uninorte.webp" alt="Universidad del Norte" loading="lazy" width="447" height="120"><img src="logos/cerrejon.svg" alt="Cerrejón" loading="lazy" width="86" height="35"><img src="logos/fsfb.svg" alt="Fundación Santa Fe de Bogotá" loading="lazy" width="184" height="60"><img src="logos/etb.webp" alt="ETB" loading="lazy" width="157" height="120"><img src="logos/udistrital.webp" alt="Universidad Distrital" loading="lazy" width="124" height="120"><img src="logos/pazdelrio.webp" alt="Acerías Paz del Río" loading="lazy" width="221" height="54"></div></div>
+  <div class="marquee rev"><div class="track"><img src="logos/puertobaq.webp" alt="Puerto de Barranquilla" loading="lazy" width="340" height="120"><img src="logos/sprbun.webp" alt="Sociedad Portuaria de Buenaventura" loading="lazy" width="257" height="66"><img src="logos/riopaila.webp" alt="Riopaila Castilla" loading="lazy" width="396" height="80"><img src="logos/unisinu.webp" alt="Universidad del Sinú" loading="lazy" width="120" height="120"><img src="logos/compensar.webp" alt="Compensar" loading="lazy" width="250" height="69"><img src="logos/dann.webp" alt="Hoteles Dann" loading="lazy" width="154" height="120"><img src="logos/sonesta.webp" alt="Sonesta" loading="lazy" width="450" height="98"><img src="logos/bogotaplaza.webp" alt="Hotel Bogotá Plaza" loading="lazy" width="156" height="120"><img src="logos/serenadelmar.webp" alt="Hospital Serena del Mar" loading="lazy" width="396" height="118"><img src="logos/puertobaq.webp" alt="Puerto de Barranquilla" loading="lazy" width="340" height="120"><img src="logos/sprbun.webp" alt="Sociedad Portuaria de Buenaventura" loading="lazy" width="257" height="66"><img src="logos/riopaila.webp" alt="Riopaila Castilla" loading="lazy" width="396" height="80"><img src="logos/unisinu.webp" alt="Universidad del Sinú" loading="lazy" width="120" height="120"><img src="logos/compensar.webp" alt="Compensar" loading="lazy" width="250" height="69"><img src="logos/dann.webp" alt="Hoteles Dann" loading="lazy" width="154" height="120"><img src="logos/sonesta.webp" alt="Sonesta" loading="lazy" width="450" height="98"><img src="logos/bogotaplaza.webp" alt="Hotel Bogotá Plaza" loading="lazy" width="156" height="120"><img src="logos/serenadelmar.webp" alt="Hospital Serena del Mar" loading="lazy" width="396" height="118"></div></div>
+</section>
+    </div>
+</section>
+
+<!-- INDUSTRIAS -->
+<section class="sec alt" id="industrias">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Industrias</p>
+      <h2>Conocemos la operación de su sector</h2>
+      <p>Los proyectos que funcionan nacen de entender cómo trabaja cada industria: sus ventanas de cambio, su regulación y sus usuarios.</p>
+    </div>
+    <div class="grid3">
+      <a class="ind" href="#casos"><h3>Educación superior</h3><p>Redes de campus, Wi-Fi para decenas de miles de usuarios, admisiones automatizadas con IA. Javeriana, Externado, UdeA, La Sabana, Uninorte.</p></a>
+      <a class="ind" href="#mindx"><h3>Salud</h3><p>Agendamiento de citas con IA, redes hospitalarias críticas y observabilidad 24/7.</p></a>
+      <a class="ind" href="#omnicanalidad"><h3>Servicios financieros y cooperativas</h3><p>Contact center en la nube, cobranzas automatizadas y seguridad de acceso bajo exigencias de cumplimiento.</p></a>
+      <a class="ind" href="#mindx"><h3>Gobierno y sector público</h3><p>PQRS con IA dentro de los términos de la Ley 1755, atención ciudadana y datos gestionados en el país.</p></a>
+      <a class="ind" href="#mindx"><h3>Energía e industria</h3><p>Automatización de talento humano y procesos internos a escala, como en Ecopetrol.</p></a>
+      <a class="ind" href="#omnicanalidad"><h3>Telcos y BPO</h3><p>Plataformas de atención para operaciones de cientos de agentes y proyectos de conectividad a gran escala.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- CASOS -->
+<section class="sec" id="casos">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Resultados comprobados</p>
+      <h2>Casos de éxito con cifras, no con adjetivos</h2>
+      <p>Cada caso se levanta con el mismo formato: situación inicial, costo de no actuar, solución, cambio medible y voz del cliente.</p>
+    </div>
+    <div class="cases">
+      <article class="cc">
+        <div class="top"><span class="eyebrow">Networking · Aruba CX · Central</span><h3>Nuevo Core y Distribución del campus en 8 meses, sin traumatismos</h3><div class="logo-strip"><img src="logos/javeriana.webp" alt="Pontificia Universidad Javeriana" width="171" height="67"></div></div>
+        <div class="body">
+          <p>El backbone del campus tenía cerca de 10 años de servicio; la distribución ya estaba en fin de vida y el core lo alcanzaba en 2027. AXD renovó con 4 CX 6405 v2 en Core VSX y 27 CX 8360/8100 en Distribución, Central y NetEdit a 5 años, en ventanas de vacaciones y festivos.</p>
+          <div class="kpis">
+            <div><b>23 → 0</b><span>equipos en fin de vida</span></div>
+            <div><b>2,5×</b><span>capacidad del core (40 → 100 Gbps)</span></div>
+            <div><b>~USD 100K</b><span>al año que dejan de pagarse en soporte de equipos obsoletos</span></div>
+            <div><b>+WLAN</b><span>renovación inalámbrica incluida con el mismo presupuesto</span></div>
+          </div>
+          <!-- NOTA INTERNA (no publicar): caso Javeriana pendiente de autorización escrita del cliente. -->
+          <div class="foot"><a class="btn ghost sm" href="#contacto">Leer el caso</a></div>
+        </div>
+      </article>
+      <article class="cc">
+        <div class="top"><span class="eyebrow">Networking · WLAN Wi-Fi 6E</span><h3>Wi-Fi 6E en las sedes regionales en 6 meses</h3><div class="logo-strip"><img src="logos/udea.webp" alt="Universidad de Antioquia" width="450" height="112"></div></div>
+        <div class="body">
+          <p>Los access points anteriores habían cumplido su ciclo y limitaban a usuarios que ya demandaban más capacidad. Renovación por fases con Aruba 635 y 655, 802.1X y WPA3, integrada a la gestión existente.</p>
+          <div class="kpis">
+            <div><b>98%</b><span>de cobertura en las sedes intervenidas</span></div>
+            <div><b>6 GHz</b><span>nueva banda para los usuarios</span></div>
+            <div><b>6 meses</b><span>primeras sedes en producción al tercer mes</span></div>
+            <div><b>8/10</b><span>probabilidad de recomendar a AXD</span></div>
+          </div>
+          <div class="quote">“El proyecto se llevó a cabo en los tiempos programados, contando con la participación del equipo técnico de AXD para la resolución de cualquier inconveniente.”<cite>— Interventor del proyecto (cita anonimizada)</cite></div>
+          <!-- NOTA INTERNA (no publicar): caso UdeA de uso interno, sin autorización externa para publicar logo ni cifras. -->
+        </div>
+      </article>
+      <article class="cc">
+        <div class="top"><span class="eyebrow">MindX · Admisiones</span><h3>De la campaña de promoción a la entrevista agendada, con IA y asesores humanos</h3><div class="logo-strip"><b>Universidad de primer nivel</b></div></div>
+        <div class="body">
+          <p>MindX opera las campañas de promoción de la oferta académica, atiende las inquietudes de los aspirantes, escala a un asesor humano cuando la conversación lo requiere y agenda las entrevistas de admisión.</p>
+          <div class="kpis">
+            <div><b>24/7</b><span>atención a aspirantes</span></div>
+            <div><b>90%</b><span>resuelto sin intervención humana</span></div>
+            <div><b>&gt;1.000</b><span>entrevistas agendadas al mes</span></div>
+            <div><b>&gt;100.000</b><span>mensajes al mes y más de 12.000 respuestas de prospectos</span></div>
+          </div>
+          <div class="foot"><span class="tag">Caso en producción</span><a class="btn ghost sm" href="#contacto">Leer el caso</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUÉ AXD + ALIADOS -->
+<section class="sec alt" id="empresa">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Por qué AXD</p>
+      <h2>Sesenta años de ingeniería local, con tecnología de los líderes mundiales</h2>
+      <p>Desde ITT y Alcatel hasta la IA gobernada: una compañía colombiana que acompaña a sus clientes durante décadas y no solo durante el proyecto.</p>
+    </div>
+    <div class="why">
+      <div><b>60 años</b><span>de trayectoria continua en telecomunicaciones y TI en Colombia.</span></div>
+      <div><b>Platinum</b><span>partner de HPE Aruba Networking; ingenieros certificados en cada línea.</span></div>
+      <div><b>IA propia</b><span>MindX: agentes con humano en el ciclo, modelos a su elección y procesamiento de datos donde usted decida, en la nube o en sus premisas.</span></div>
+      <div><b>CAPEX u OPEX</b><span>compra, servicio hasta 60 meses o Buy &amp; Leaseback de su base instalada.</span></div>
+    </div>
+    <div class="ally">
+      <span class="eyebrow" style="flex-basis:100%">Aliados tecnológicos</span>
+      <div class="partner"><div><b>HPE Aruba Networking</b><small>Platinum Partner</small></div></div>
+      <div class="partner"><img src="logos/zoom.svg" alt="Zoom" width="1000" height="225"></div>
+      <div class="partner"><img src="logos/five9.svg" alt="Five9" width="100" height="53"></div>
+      <div class="partner"><img src="logos/ale.webp" alt="Alcatel-Lucent Enterprise" width="382" height="83"></div>
+      <div class="partner"><img src="logos/nokia.svg" alt="Nokia" width="170" height="40"></div>
+      <a class="partner" href="https://mindxworld.com" target="_blank" rel="noopener" style="text-decoration:none"><div><b>MindX</b><small>IA Gobernada · mindxworld.com ↗</small></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section class="sec" id="insights">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Insights</p>
+      <h2>Lo que un director de TI necesita saber este año</h2>
+    </div>
+    <div class="grid3">
+      <a class="post" href="#contacto"><span class="eyebrow">Networking</span><h3>Su core de red llega a fin de vida: qué hacer con 18 meses de anticipación</h3><p>Plazos reales de contratación, importación y migración cuando solo puede cortar en vacaciones o festivos.</p><span class="meta">Guía · 8 min</span></a>
+      <a class="post" href="#contacto"><span class="eyebrow">MindX</span><h3>PQRS con IA y humano en el ciclo: cómo cumplir la Ley 1755 sin crecer la nómina</h3><p>Radicación, clasificación, borrador y aprobación: dónde entra la IA y dónde debe quedarse la persona.</p><span class="meta">Artículo · 6 min</span></a>
+      <a class="post" href="#contacto"><span class="eyebrow">Omnicanalidad</span><h3>De la PBX a Zoom Phone y Contact Center: el plan de migración por sedes</h3><p>Numeración, portabilidad, grabación y qué hacer con la telefonía analógica que queda.</p><span class="meta">Guía · 7 min</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIO TÉCNICO + LEAD -->
+<section class="sec alt support" id="contacto">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Servicio técnico</p>
+      <h2>¿Ya es cliente? Contáctenos</h2>
+      <p>Comuníquese con nuestro equipo de servicio técnico por teléfono o correo electrónico. Registramos su caso con la prioridad correcta y lo escalamos a un ingeniero de AXD cuando hace falta.</p>
+      <ul>
+        <li>Número de caso y seguimiento por WhatsApp o correo</li>
+        <li>Escalamiento según el SLA de su contrato</li>
+      </ul>
+      <p class="note" style="margin-top:1.5rem"><b>Líneas de atención:</b> <a href="tel:+573183506351">(+57)&nbsp;318&nbsp;350&nbsp;6351</a> · <a href="tel:+573183387004">(+57)&nbsp;318&nbsp;338&nbsp;7004</a> · <a href="mailto:comunicaciones@axd.com.co">comunicaciones@axd.com.co</a><br>Carrera 9 # 115-06, Of. 2005-2006, Edificio Tierra Firme, Bogotá</p>
+    </div>
+    <div class="leadbox">
+      <p class="eyebrow" style="color:var(--gold-2)">Hablemos</p>
+      <h2>Hable con un experto</h2>
+      <p>Cuéntenos qué quiere resolver. Un especialista de la línea correspondiente lo contacta en menos de un día hábil.</p>
+      <form id="leadForm" method="post">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Nombre<input id="lf-name" type="text" name="name" required placeholder="Nombre y apellido" autocomplete="name"></label>
+        <label>Correo corporativo<input id="lf-mail" name="email" type="email" required placeholder="nombre@empresa.com" autocomplete="email"></label>
+        <label>Empresa<input id="lf-org" type="text" name="company" required placeholder="Organización" autocomplete="organization"></label>
+        <label>Me interesa
+          <select id="lf-line" name="interest"><option>Omnicanalidad (Zoom / Five9)</option><option>MindX · IA Gobernada</option><option>Networking y ciberseguridad</option><option>Más de una línea</option></select>
+        </label>
+        <label class="full">¿Qué quiere lograr? (opcional)<textarea id="lf-msg" name="message" rows="2" placeholder="Ej.: renovar el core antes de 2027; automatizar PQRS; migrar la telefonía a la nube"></textarea></label>
+        <div class="full" style="grid-column:1/-1;display:flex;gap:.8rem;align-items:center;flex-wrap:wrap">
+          <button class="btn" type="submit">Enviar solicitud</button>
+          <span style="font-size:.78rem;color:rgba(243,239,228,.6)">Al enviar acepta la política de tratamiento de datos de AXD.</span>
+        </div>
+      </form>
+      <div class="ok" id="leadOk">Recibimos su solicitud. Un especialista le escribirá en menos de un día hábil.</div>
+      <div class="ok" id="leadErr" style="border-color:var(--gold)"><span id="leadErrMsg">No pudimos enviar la solicitud desde este navegador.</span> Escríbanos a <a href="mailto:presidencia@axd.com.co"><b>presidencia@axd.com.co</b></a>. <button type="button" class="btn ghost sm" id="copyLead" style="margin-top:.6rem;color:var(--navy-fg)">Copiar solicitud</button></div>
+      <p class="trust">Sus datos se usan solo para atender esta solicitud. No compartimos información con terceros. Este formulario está protegido por reCAPTCHA; aplican la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad</a> y los <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Términos del servicio</a> de Google.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="logos/axd.png" alt="AXD" style="height:30px;width:auto;display:block" width="202" height="102">
+      <p style="margin-top:.6rem;max-width:28rem">AXD S.A.S. · Integrador tecnológico. 60 años conectando y transformando organizaciones en Colombia y Latinoamérica.</p>
+      <p style="margin-top:.6rem">Bogotá · Cali · Barranquilla · Medellín · Miami · Ciudad de México · Santiago · Quito</p>
+    </div>
+    <div><h3>Soluciones</h3><a href="#omnicanalidad">Omnicanalidad</a><a href="#mindx">MindX · IA Gobernada</a><a href="https://mindxworld.com" target="_blank" rel="noopener">mindxworld.com ↗</a><a href="#networking">Networking y ciberseguridad</a><a href="#industrias">Industrias</a><a href="#casos">Casos de éxito</a></div>
+    <div><h3>Atención</h3><a href="#contacto">Hablar con un experto</a><a href="#">Reportar actividades sospechosas</a></div>
+    <div><h3>Empresa</h3><a href="#empresa">Quiénes somos</a><a href="#insights">Insights</a><a href="#">Política de privacidad y datos</a><a href="#">Seguridad de la información</a><a href="#">Accesibilidad</a></div>
+    <div class="copy"><span>AXD © 2026 · NIT 901.521.203-2</span><span>LinkedIn axd-sas · Instagram axd.sas</span></div>
+  </div>
+</footer>
+
+<!-- Config publica (URL de la API y claves publicas) justo antes del script principal: no bloquea el render -->
+<script src="assets/config.js"></script>
 <script>
-const HOY='2026-10-13';
-const fmt=d=>{const[a,m,dd]=d.split('-');return `${dd}/${m}/${a}`};
-const $=id=>document.getElementById(id);
-let uid=100;
+/* ---------- NAV ---------- */
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
 
-/* ---------- DATOS FICTICIOS ---------- */
-const DB={
- pacientes:[
-  {id:'1012462680',tipo:'CC',nombre:'Steven Fernando Caicedo',nac:'1996-03-14',sexo:'Masculino',tel:'300 000 0000',dir:'Calle 00 # 00-00, Bogotá',email:'paciente.demo@example.com',regimen:'Contributivo',nivel:'Categoría A',estado:'Activo',cotizante:'Cotizante',ips:'IPS Central – Bogotá',sangre:'O+',alergias:['Penicilina','Ibuprofeno (leve)'],
-   vitales:[{f:'2026-10-13',ta:'118/76',fc:72,fr:16,temp:36.6,sat:98,peso:74,talla:176}],
-   dx:[{cie:'J30.4',desc:'Rinitis alérgica, no especificada',f:'2026-08-02'},{cie:'M54.5',desc:'Lumbago no especificado',f:'2026-10-05'}],
-   evol:[{f:'2026-10-05',med:'Dra. Laura Martínez',txt:'Paciente consulta por dolor lumbar de 1 semana de evolución, sin irradiación ni déficit neurológico. Examen físico: contractura paravertebral. Plan: analgesia, medidas posturales, estudios de apoyo.'},{f:'2026-08-02',med:'Dr. Andrés Rivas',txt:'Rinitis alérgica estacional. Se formula antihistamínico. Control en 3 meses.'}]},
-  {id:'52874113',tipo:'CC',nombre:'María Alejandra Pérez Torres',nac:'1984-11-02',sexo:'Femenino',tel:'310 000 0001',dir:'Carrera 00 # 00-00',email:'demo2@example.com',regimen:'Contributivo',nivel:'Categoría B',estado:'Activo',cotizante:'Beneficiario',ips:'IPS Norte – Bogotá',sangre:'A+',alergias:['Ninguna conocida'],vitales:[],dx:[{cie:'E11.9',desc:'Diabetes mellitus tipo 2 sin complicaciones',f:'2026-06-10'}],evol:[]},
-  {id:'79456231',tipo:'CC',nombre:'Carlos Andrés Rojas Pinto',nac:'1970-07-21',sexo:'Masculino',tel:'320 000 0002',dir:'Avenida 00 # 00-00',email:'demo3@example.com',regimen:'Subsidiado',nivel:'Nivel 1',estado:'Activo',cotizante:'Cabeza de familia',ips:'IPS Central – Bogotá',sangre:'B+',alergias:['Sulfas'],vitales:[],dx:[{cie:'I10',desc:'Hipertensión esencial (primaria)',f:'2026-03-15'}],evol:[]},
-  {id:'41233987',tipo:'CC',nombre:'Luz Marina Gómez Díaz',nac:'1955-01-30',sexo:'Femenino',tel:'315 000 0003',dir:'Diagonal 00 # 00-00',email:'demo4@example.com',regimen:'Contributivo',nivel:'Categoría A',estado:'Suspendido',cotizante:'Pensionada',ips:'IPS Norte – Bogotá',sangre:'AB+',alergias:['Ninguna conocida'],vitales:[],dx:[],evol:[]}
- ],
- citas:[
-  {id:1,pid:'1012462680',esp:'Medicina General',med:'Dra. Laura Martínez',f:'2026-10-13',h:'11:30',estado:'Confirmada',sede:'IPS Central'},
-  {id:2,pid:'1012462680',esp:'Ortopedia y Traumatología',med:'Dr. Felipe Ocampo',f:'2026-10-21',h:'08:20',estado:'Programada',sede:'IPS Central'},
-  {id:3,pid:'1012462680',esp:'Fisioterapia',med:'Ft. Camila Ruiz',f:'2026-10-27',h:'14:00',estado:'Programada',sede:'IPS Norte'},
-  {id:4,pid:'52874113',esp:'Endocrinología',med:'Dra. Sofía Navarro',f:'2026-10-13',h:'09:40',estado:'Atendida',sede:'IPS Norte'},
-  {id:5,pid:'79456231',esp:'Medicina General',med:'Dra. Laura Martínez',f:'2026-10-13',h:'12:10',estado:'Programada',sede:'IPS Central'}
- ],
- ordenes:[
-  {id:1,pid:'1012462680',tipo:'Laboratorio',desc:'Hemograma completo',f:'2026-10-05',estado:'Procesada',prio:'Rutina'},
-  {id:2,pid:'1012462680',tipo:'Laboratorio',desc:'Proteína C reactiva',f:'2026-10-05',estado:'Pendiente',prio:'Rutina'},
-  {id:3,pid:'1012462680',tipo:'Imágenes',desc:'Resonancia magnética de columna lumbosacra',f:'2026-10-05',estado:'En autorización',prio:'Prioritaria'},
-  {id:4,pid:'1012462680',tipo:'Procedimiento',desc:'Terapia física – 10 sesiones',f:'2026-10-05',estado:'Autorizada',prio:'Rutina'}
- ],
- meds:[
-  {id:1,pid:'1012462680',nom:'Acetaminofén 500 mg tableta',dosis:'1 tableta cada 8 horas por 7 días',cant:21,f:'2026-10-05',estado:'Dispensada'},
-  {id:2,pid:'1012462680',nom:'Loratadina 10 mg tableta',dosis:'1 tableta cada día por 30 días',cant:30,f:'2026-08-02',estado:'Dispensada'}
- ],
- labs:[
-  {id:1,oid:1,pid:'1012462680',f:'2026-10-06',res:[['Hemoglobina','15.1','g/dL','13.5 – 17.5'],['Hematocrito','45','%','40 – 52'],['Leucocitos','6.800','/µL','4.500 – 11.000'],['Plaquetas','245.000','/µL','150.000 – 450.000']]}
- ],
- auts:[
-  {id:'AUT-000731',oid:3,pid:'1012462680',serv:'Resonancia magnética de columna lumbosacra',f:'2026-10-05',estado:'En trámite'},
-  {id:'AUT-000729',oid:4,pid:'1012462680',serv:'Terapia física – 10 sesiones',f:'2026-10-05',estado:'Autorizada'}
- ]
+/* ---------- LOGOS ---------- */
+/* Cada pista repite los logos para el bucle continuo; se marcan los repetidos para ocultarlos cuando no hay animacion */
+document.querySelectorAll('.track').forEach(t=>{const seen=new Set();[...t.children].forEach(el=>{const k=el.getAttribute('src')||el.textContent.trim();if(seen.has(k))el.setAttribute('data-dup','');else seen.add(k)})});
+
+/* ---------- LEAD FORM ---------- */
+/* Formulario "Hable con un experto" → API de MindX World (Strapi, POST /axd-leads) con reCAPTCHA Enterprise.
+   La configuración pública (URL de la API, clave de sitio, acción) vive en assets/config.js.
+   Si reCAPTCHA no carga (bloqueador) o la API falla, se muestra la alternativa con "Copiar solicitud". */
+const CFG=window.AXD_CONFIG||{};
+let recaptchaPromise=null;
+const loadRecaptcha=()=>{
+  if(recaptchaPromise)return recaptchaPromise;
+  recaptchaPromise=new Promise((resolve,reject)=>{
+    if(window.grecaptcha&&window.grecaptcha.enterprise){window.grecaptcha.enterprise.ready(resolve);return}
+    const s=document.createElement('script');
+    s.src='https://www.google.com/recaptcha/enterprise.js?render='+encodeURIComponent(CFG.recaptchaSiteKey);
+    s.async=true;
+    s.onload=()=>window.grecaptcha.enterprise.ready(resolve);
+    s.onerror=()=>{recaptchaPromise=null;reject(new Error('reCAPTCHA no disponible'))};
+    document.head.appendChild(s);
+  });
+  return recaptchaPromise;
 };
-const ST={pid:'1012462680',view:'dashboard'};
-const P=()=>DB.pacientes.find(p=>p.id===ST.pid);
-const edad=n=>{const a=new Date(HOY),b=new Date(n);let e=a.getFullYear()-b.getFullYear();if(a<new Date(a.getFullYear(),b.getMonth(),b.getDate()))e--;return e};
-const badge=e=>{const m={Confirmada:'ok',Programada:'info',Atendida:'gray',Cancelada:'err',Procesada:'ok',Pendiente:'warn','En autorización':'warn',Autorizada:'ok','En trámite':'warn',Dispensada:'ok',Activo:'ok',Suspendido:'err',Negada:'err'};return `<span class="badge b-${m[e]||'gray'}">${e}</span>`};
-
-/* ---------- NAVEGACIÓN ---------- */
-const MENU=[['dashboard','🏠','Inicio'],['pacientes','👥','Pacientes'],['historia','📋','Historia clínica'],['citas','📅','Citas médicas'],['ordenes','📝','Órdenes médicas'],['meds','💊','Fórmulas / Medicamentos'],['labs','🧪','Resultados de laboratorio'],['auts','✅','Autorizaciones'],['afil','🪪','Afiliación']];
-function go(v){ST.view=v;render()}
-function render(){
-  $('nav').innerHTML=MENU.map(m=>`<a class="${ST.view===m[0]?'act':''}" onclick="go('${m[0]}')">${m[1]}<span class="t">${m[2]}</span></a>`).join('');
-  $('titulo').textContent=MENU.find(m=>m[0]===ST.view)[2];
-  const p=P();$('pctx').textContent=`Paciente: ${p.nombre} · ${p.tipo} ${p.id}`;
-  $('content').innerHTML=V[ST.view]();
+const recaptchaToken=()=>loadRecaptcha().then(()=>window.grecaptcha.enterprise.execute(CFG.recaptchaSiteKey,{action:CFG.recaptchaAction}));
+const clip=(v,max)=>(v==null?'':String(v)).trim().slice(0,max);
+const FORM_ERRORS={
+  es:{recaptcha:'No pudimos verificar su solicitud con la protección anti-spam. Espere unos segundos e intente de nuevo.',blocked:'No se pudo cargar la verificación anti-spam (Google reCAPTCHA). Si usa un bloqueador de contenido, permita este sitio e intente de nuevo.',rate:'Recibimos varias solicitudes seguidas desde su conexión. Intente de nuevo en un minuto.',invalid:'Revise los datos del formulario (por ejemplo, el correo) e intente de nuevo.',network:'No pudimos enviar la solicitud desde este navegador.'},
+  en:{recaptcha:'We could not verify your request with the anti-spam protection. Please wait a few seconds and try again.',blocked:'The anti-spam check (Google reCAPTCHA) could not load. If you use a content blocker, allow this site and try again.',rate:'We received several requests in a row from your connection. Please try again in a minute.',invalid:'Please check the form details (for example, your email) and try again.',network:'We could not send the request from this browser.'}
+};
+let leadText='';
+const leadForm=document.getElementById('leadForm');
+/* Precarga reCAPTCHA solo cuando el visitante entra al formulario (mejor puntaje; no carga Google a quien solo navega) */
+leadForm.addEventListener('focusin',()=>{if(CFG.recaptchaSiteKey)loadRecaptcha().catch(()=>{})},{once:true});
+leadForm.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const f=e.target,btn=f.querySelector('button[type=submit]'),v=id=>document.getElementById(id).value.trim();
+  if(f.querySelector('[name=_honey]').value)return;
+  const lang=curLang==='en'?'en':'es';
+  leadText=`Nombre: ${v('lf-name')}\nEmpresa: ${v('lf-org')}\nCorreo: ${v('lf-mail')}\nInterés: ${v('lf-line')}\n\nQué quiere lograr:\n${v('lf-msg')||'(no indicado)'}\n\nOrigen: formulario www.axd.com.co`;
+  const data={name:clip(v('lf-name'),150),company:clip(v('lf-org'),200),email:clip(v('lf-mail'),254),interest:clip(v('lf-line'),100),message:clip(v('lf-msg'),2000),lang:lang,page:clip(location.origin+location.pathname,200)};
+  btn.disabled=true;btn.textContent=lang==='en'?'Sending…':'Enviando…';
+  document.getElementById('leadOk').classList.remove('show');document.getElementById('leadErr').classList.remove('show');
+  const fail=kind=>{const err=new Error(kind);err.kind=kind;return err};
+  try{
+    if(CFG.recaptchaSiteKey){try{data.recaptchaToken=await recaptchaToken()}catch(_){throw fail('blocked')}}
+    const r=await fetch(CFG.apiUrl+'/axd-leads',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({data})});
+    if(!r.ok)throw fail(r.status===403?'recaptcha':r.status===429?'rate':r.status===400?'invalid':'network');
+    document.getElementById('leadOk').classList.add('show');btn.textContent=lang==='en'?'Request sent':'Solicitud enviada';f.reset();
+    if(window.gtag)window.gtag('event','lead_submit',{interest:data.interest});
+  }catch(err){
+    const msgs=FORM_ERRORS[lang];
+    document.getElementById('leadErrMsg').textContent=msgs[err&&err.kind]||msgs.network;
+    document.getElementById('leadErr').classList.add('show');btn.disabled=false;btn.textContent=lang==='en'?'Retry':'Reintentar envío';
+  }
+});
+document.getElementById('copyLead').addEventListener('click',async e=>{
+  const txt=`Para: presidencia@axd.com.co\n`+leadText;
+  try{await navigator.clipboard.writeText(txt);e.target.textContent='Copiado'}
+  catch(err){const ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');e.target.textContent='Copiado'}catch(_){e.target.textContent='Seleccione y copie manualmente'}ta.remove()}
+});
+/* Botones "Agenda una demo": preseleccionan la línea y el mensaje del formulario */
+document.querySelectorAll('a[data-line]').forEach(a=>a.addEventListener('click',()=>{
+  const sel=document.getElementById('lf-line');[...sel.options].forEach(o=>{if(o.text===a.dataset.line)sel.value=o.text});
+  const m=document.getElementById('lf-msg');if(!m.value)m.value=a.dataset.msg||'';
+  setTimeout(()=>document.getElementById('lf-name').focus({preventScroll:true}),600);
+}));
+/* ---------- IDIOMA ES / EN ---------- */
+const I18N_EN={"Ir al contenido": "Skip to content", "Omnicanalidad (Zoom / Five9)": "Omnichannel (Zoom / Five9)", "Menú": "Menu", "Soluciones ▾": "Solutions ▾", "Omnicanalidad": "Omnichannel", "Zoom · Five9 — contact center y colaboración en la nube": "Zoom · Five9 — cloud contact center and collaboration", "MindX · IA Gobernada": "MindX · Governed AI", "PQRS · Cobranzas · MindX ONE · mindxworld.com": "Citizen requests (PQRS) · Collections · MindX ONE · mindxworld.com", "Networking y ciberseguridad": "Networking & cybersecurity", "Por industria": "By industry", "Educación, salud, financiero, gobierno, energía, telcos": "Education, healthcare, finance, government, energy, telcos", "Servicio técnico": "Technical support", "Casos de éxito": "Case studies", "Empresa": "Company", "Hablar con un experto": "Talk to an expert", "Integrador tecnológico · 60 años · Colombia y Latinoamérica": "Technology integrator · 60 years · Colombia and Latin America", "La red que sostiene su operación, los canales que atienden a sus clientes y la": "The network that runs your operation, the channels that serve your customers, and the", "IA gobernada": "governed AI", "que automatiza sus procesos.": "that automates your processes.", "Lideramos la transformación tecnológica de las organizaciones, convirtiendo conocimiento e innovación en soluciones que generan impacto, competitividad y valor sostenible.": "We lead the technological transformation of organizations, turning knowledge and innovation into solutions that deliver impact, competitiveness and sustainable value.", "Ver resultados de clientes": "See customer results", "Respuesta en menos de un día hábil · Sin compromiso": "Reply within one business day · No commitment", "años construyendo la infraestructura de empresas líderes": "years building the infrastructure of leading companies", "proyectos ejecutados": "projects delivered", "partner de HPE Aruba Networking, con ingenieros certificados": "HPE Aruba Networking partner, with certified engineers", "mercados: Colombia, Chile, México, Ecuador y Miami": "markets: Colombia, Chile, Mexico, Ecuador and Miami", "Confían en AXD": "They trust AXD", "Solución 01 · Omnicanalidad": "Solution 01 · Omnichannel", "Atienda a sus clientes en cualquier canal, desde una sola plataforma": "Serve your customers on any channel, from a single platform", "Voz, chat, WhatsApp, correo y video con analítica e IA incorporada. Diseñamos, migramos y operamos contact centers en la nube para organizaciones que no pueden dejar de atender.": "Voice, chat, WhatsApp, email and video with built-in analytics and AI. We design, migrate and operate cloud contact centers for organizations that cannot stop serving.", "Contact center nativo en video y voz": "Video- and voice-native contact center", "Una sola experiencia para agentes y clientes, con enrutamiento inteligente, AI Companion y Zoom Phone integrado. Ideal para servicio al cliente, admisiones y mesas de ayuda.": "One experience for agents and customers, with smart routing, AI Companion and integrated Zoom Phone. Ideal for customer service, admissions and help desks.", "Operaciones de alto volumen": "High-volume operations", "Marcación inbound/outbound, workforce management y analítica para operaciones de cobranzas, ventas y servicio con cientos de agentes.": "Inbound/outbound dialing, workforce management and analytics for collections, sales and service operations with hundreds of agents.", "Servicios AXD": "AXD services", "Migración, integración y operación": "Migration, integration and operations", "Diseño de la experiencia, integración con CRM y sistemas core, migración desde plataformas on-premise y soporte local con SLA. Los agentes de MindX se conectan a cualquiera de las dos plataformas.": "Experience design, CRM and core-system integration, migration from on-premise platforms and local support with SLAs. MindX agents connect to either platform.", "Hablar con un especialista": "Talk to a specialist", "Clientes de Omnicanalidad": "Omnichannel customers", "Solución 02 · MindX · IA Gobernada": "Solution 02 · MindX · Governed AI", "Agentes de IA que automatizan procesos, con una persona en el ciclo": "AI agents that automate processes, with a human in the loop", "Plataforma low-code de agentes de IA. Cada flujo es un grafo auditable; cada agente tiene su modelo, sus herramientas y su aprobación humana. Usted decide qué se automatiza, qué se aprueba y dónde corren los datos.": "A low-code AI agent platform. Every flow is an auditable graph; every agent has its model, its tools and its human approval. You decide what gets automated, what gets approved and where the data runs.", "Responda cada PQRS a tiempo y gaste menos de un tercio de lo que paga hoy": "Answer every citizen request on time and spend less than a third of what you pay today", "La IA radica, clasifica, enruta y redacta la respuesta; un experto de su equipo la revisa y aprueba en segundos. Vigilancia automática de los plazos de la Ley 1755, para que ninguna petición venza.": "AI files, classifies, routes and drafts the reply; an expert on your team reviews and approves it in seconds. Automatic tracking of legal deadlines (Law 1755), so no request expires.", ">70% de ahorro": ">70% savings", "frente a atender las PQRS con personal propio o con un BPO tercerizado": "versus handling requests with in-house staff or an outsourced BPO", "Desde COP $10.000 por PQRS": "From COP $10,000 per request", "todo incluido: mensajería, IA, procesamiento e integración con sus sistemas actuales": "all inclusive: messaging, AI, processing and integration with your current systems", "Agenda una demo": "Book a demo", "Cobranzas": "Collections", "Cobre antes, cobre más y deje que la IA haga el seguimiento": "Collect sooner, collect more, and let AI do the follow-up", "El agente contacta al deudor por WhatsApp, voz y correo, negocia dentro de sus políticas y hace seguimiento de forma autónoma hasta que ocurre el pago o se firma un acuerdo. Su equipo solo interviene en los casos que la IA escala.": "The agent contacts the debtor by WhatsApp, voice and email, negotiates within your policies and follows up autonomously until a payment or a payment agreement happens. Your team only steps in on the cases the AI escalates.", "−30 días o más": "−30 days or more", "de reducción en los días promedio de cartera con automatización basada en IA": "reduction in days sales outstanding with AI-based automation", "Desde COP $15.000 por proceso de cobro": "From COP $15,000 per collection process", "Una sola consola para todas las alarmas de su red, de todos los fabricantes": "One console for every alarm on your network, from every vendor", "MindX ONE recoge las alarmas de todas las tecnologías y marcas presentes en su red, las deduplica y ejecuta el análisis de causa raíz de forma automática. Menos carga para el equipo de gestión, más tiempo de actividad y mejor desempeño de la red.": "MindX ONE collects alarms from every technology and brand on your network, deduplicates them and runs root cause analysis automatically. Less workload for the operations team, more uptime and better network performance.", "Multifabricante": "Multi-vendor", "LAN, WLAN, PON, seguridad y servidores en una misma plataforma de gestión de alarmas": "LAN, WLAN, PON, security and servers in a single alarm-management platform", "RCA automático": "Automatic RCA", "33.000 eventos diarios reducidos a 2.150 alarmas útiles en un cliente en producción": "33,000 daily events reduced to 2,150 actionable alarms at a customer in production", "¿Quiere conocer la plataforma a fondo? Visite": "Want to know the platform in depth? Visit", ", el sitio oficial de MindX: producto, programa de integradores y documentación.": ", MindX's official site: product, integrator program and documentation.", "Clientes de MindX": "MindX customers", "Solución 03 · Networking y ciberseguridad": "Solution 03 · Networking & cybersecurity", "Redes de campus, WLAN y seguridad de acceso que no se detienen": "Campus networks, WLAN and access security that never stop", "Diseñamos, renovamos y operamos la red de universidades, hospitales, bancos y entidades públicas. Canal Platinum de HPE Aruba Networking con ingenieros certificados y más de cinco décadas de experiencia en Colombia.": "We design, refresh and operate the networks of universities, hospitals, banks and public entities. HPE Aruba Networking Platinum partner with certified engineers and more than five decades of experience in Colombia.", "Partner Platinum · CX · Central · ClearPass": "Platinum Partner · CX · Central · ClearPass", "Renovación de campus": "Campus refresh", "Core, distribución y acceso sin obsolescencia": "Core, distribution and access with no end-of-life risk", "Migración de su plataforma actual a Aruba CX con VSX, 100 Gbps en el core, gestión con Aruba Central y NetEdit, y segmentación dinámica con ClearPass.": "Migration from your current platform to Aruba CX with VSX, 100 Gbps in the core, management with Aruba Central and NetEdit, and dynamic segmentation with ClearPass.", "Evaluar mi red": "Assess my network", "Wi-Fi 6E para sedes exigentes": "Wi-Fi 6E for demanding sites", "Access points Aruba 635/655, banda de 6 GHz, 802.1X con WPA3 y gestión centralizada. Despliegues por fases para no interrumpir el semestre ni la operación.": "Aruba 635/655 access points, 6 GHz band, 802.1X with WPA3 and centralized management. Phased rollouts so neither the semester nor operations are interrupted.", "Evaluar mi WLAN": "Assess my WLAN", "Modelos de inversión": "Investment models", "CAPEX o servicio hasta 60 meses": "CAPEX or service up to 60 months", "Compra, arriendo con opción de compra o Buy & Leaseback de la base instalada. Soporte de fábrica y local a 5 años incluido en el esquema.": "Purchase, lease-to-own or Buy & Leaseback of your installed base. 5-year manufacturer and local support included.", "Pedir una propuesta": "Request a proposal", "Clientes de Networking": "Networking customers", "Autorización de logo pendiente": "Logo authorization pending", "Industrias": "Industries", "Conocemos la operación de su sector": "We know how your sector operates", "Los proyectos que funcionan nacen de entender cómo trabaja cada industria: sus ventanas de cambio, su regulación y sus usuarios.": "Projects that work come from understanding how each industry operates: its change windows, its regulation and its users.", "Educación superior": "Higher education", "Redes de campus, Wi-Fi para decenas de miles de usuarios, admisiones automatizadas con IA. Javeriana, Externado, UdeA, La Sabana, Uninorte.": "Campus networks, Wi-Fi for tens of thousands of users, AI-automated admissions. Javeriana, Externado, UdeA, La Sabana, Uninorte.", "Salud": "Healthcare", "Agendamiento de citas con IA, redes hospitalarias críticas y observabilidad 24/7.": "AI appointment scheduling, critical hospital networks and 24/7 observability.", "Servicios financieros y cooperativas": "Financial services and cooperatives", "Contact center en la nube, cobranzas automatizadas y seguridad de acceso bajo exigencias de cumplimiento.": "Cloud contact center, automated collections and access security under compliance requirements.", "Gobierno y sector público": "Government and public sector", "PQRS con IA dentro de los términos de la Ley 1755, atención ciudadana y datos gestionados en el país.": "AI-handled citizen requests within legal deadlines, citizen service and data managed in-country.", "Energía e industria": "Energy and industry", "Automatización de talento humano y procesos internos a escala, como en Ecopetrol.": "HR and internal-process automation at scale, as at Ecopetrol.", "Telcos y BPO": "Telcos and BPO", "Plataformas de atención para operaciones de cientos de agentes y proyectos de conectividad a gran escala.": "Service platforms for operations with hundreds of agents and large-scale connectivity projects.", "Resultados comprobados": "Proven results", "Casos de éxito con cifras, no con adjetivos": "Case studies with numbers, not adjectives", "Cada caso se levanta con el mismo formato: situación inicial, costo de no actuar, solución, cambio medible y voz del cliente.": "Every case follows the same format: starting point, cost of inaction, solution, measurable change and the customer's voice.", "Nuevo Core y Distribución del campus en 8 meses, sin traumatismos": "New campus Core and Distribution in 8 months, with no disruption", "El backbone del campus tenía cerca de 10 años de servicio; la distribución ya estaba en fin de vida y el core lo alcanzaba en 2027. AXD renovó con 4 CX 6405 v2 en Core VSX y 27 CX 8360/8100 en Distribución, Central y NetEdit a 5 años, en ventanas de vacaciones y festivos.": "The campus backbone was about 10 years old; distribution had reached end of life and the core would in 2027. AXD refreshed it with 4 CX 6405 v2 in a VSX core and 27 CX 8360/8100 in distribution, Central and NetEdit for 5 years, during holiday windows.", "equipos en fin de vida": "end-of-life devices", "capacidad del core (40 → 100 Gbps)": "core capacity (40 → 100 Gbps)", "al año que dejan de pagarse en soporte de equipos obsoletos": "per year no longer spent on support for obsolete equipment", "renovación inalámbrica incluida con el mismo presupuesto": "wireless refresh included within the same budget", "Leer el caso": "Read the case", "Wi-Fi 6E en las sedes regionales en 6 meses": "Wi-Fi 6E at regional campuses in 6 months", "Los access points anteriores habían cumplido su ciclo y limitaban a usuarios que ya demandaban más capacidad. Renovación por fases con Aruba 635 y 655, 802.1X y WPA3, integrada a la gestión existente.": "The previous access points had reached the end of their cycle and were limiting users who needed more capacity. Phased refresh with Aruba 635 and 655, 802.1X and WPA3, integrated with existing management.", "de cobertura en las sedes intervenidas": "coverage at the refreshed campuses", "nueva banda para los usuarios": "new band available to users", "6 meses": "6 months", "primeras sedes en producción al tercer mes": "first campuses live by month three", "probabilidad de recomendar a AXD": "likelihood of recommending AXD", "“El proyecto se llevó a cabo en los tiempos programados, contando con la participación del equipo técnico de AXD para la resolución de cualquier inconveniente.”": "“The project was delivered on schedule, with AXD's technical team on hand to resolve any issue.”", "— Interventor del proyecto (cita anonimizada)": "— Project supervisor (anonymized quote)", "MindX · Admisiones": "MindX · Admissions", "De la campaña de promoción a la entrevista agendada, con IA y asesores humanos": "From the promotion campaign to the scheduled interview, with AI and human advisors", "MindX opera las campañas de promoción de la oferta académica, atiende las inquietudes de los aspirantes, escala a un asesor humano cuando la conversación lo requiere y agenda las entrevistas de admisión.": "MindX runs the academic-program promotion campaigns, answers applicants' questions, escalates to a human advisor when the conversation requires it and schedules admission interviews.", "atención a aspirantes": "applicant service", "Por qué AXD": "Why AXD", "Sesenta años de ingeniería local, con tecnología de los líderes mundiales": "Sixty years of local engineering, with technology from the world's leaders", "Desde ITT y Alcatel hasta la IA gobernada: una compañía colombiana que acompaña a sus clientes durante décadas y no solo durante el proyecto.": "From ITT and Alcatel to governed AI: a Colombian company that stays with its customers for decades, not just for the project.", "60 años": "60 years", "de trayectoria continua en telecomunicaciones y TI en Colombia.": "of continuous track record in telecommunications and IT in Colombia.", "partner de HPE Aruba Networking; ingenieros certificados en cada línea.": "HPE Aruba Networking partner; certified engineers in every line.", "IA propia": "Own AI", "MindX: agentes con humano en el ciclo, modelos a su elección y procesamiento de datos donde usted decida, en la nube o en sus premisas.": "MindX: human-in-the-loop agents, models of your choice and data processing wherever you decide, in the cloud or on your premises.", "CAPEX u OPEX": "CAPEX or OPEX", "compra, servicio hasta 60 meses o Buy & Leaseback de su base instalada.": "purchase, service up to 60 months or Buy & Leaseback of your installed base.", "Aliados tecnológicos": "Technology partners", "IA Gobernada · mindxworld.com ↗": "Governed AI · mindxworld.com ↗", "Lo que un director de TI necesita saber este año": "What an IT director needs to know this year", "Su core de red llega a fin de vida: qué hacer con 18 meses de anticipación": "Your network core is reaching end of life: what to do 18 months ahead", "Plazos reales de contratación, importación y migración cuando solo puede cortar en vacaciones o festivos.": "Real timelines for procurement, import and migration when you can only cut over on holidays.", "Guía · 8 min": "Guide · 8 min", "PQRS con IA y humano en el ciclo: cómo cumplir la Ley 1755 sin crecer la nómina": "Citizen requests with AI and a human in the loop: meeting legal deadlines without growing headcount", "Radicación, clasificación, borrador y aprobación: dónde entra la IA y dónde debe quedarse la persona.": "Filing, classification, drafting and approval: where AI comes in and where the person must stay.", "Artículo · 6 min": "Article · 6 min", "De la PBX a Zoom Phone y Contact Center: el plan de migración por sedes": "From PBX to Zoom Phone and Contact Center: the site-by-site migration plan", "Numeración, portabilidad, grabación y qué hacer con la telefonía analógica que queda.": "Numbering, portability, recording and what to do with the analog telephony that remains.", "Guía · 7 min": "Guide · 7 min", "¿Ya es cliente? Contáctenos": "Already a customer? Contact us", "Comuníquese con nuestro equipo de servicio técnico por teléfono o correo electrónico. Registramos su caso con la prioridad correcta y lo escalamos a un ingeniero de AXD cuando hace falta.": "Contact our technical support team by phone or email. We log your case with the right priority and escalate it to an AXD engineer when needed.", "Número de caso y seguimiento por WhatsApp o correo": "Case number and follow-up by WhatsApp or email", "Escalamiento según el SLA de su contrato": "Escalation according to your contract's SLA", "Líneas de atención:": "Service lines:", "Hablemos": "Let's talk", "Hable con un experto": "Talk to an expert", "Cuéntenos qué quiere resolver. Un especialista de la línea correspondiente lo contacta en menos de un día hábil.": "Tell us what you want to solve. A specialist from the relevant line will contact you within one business day.", "Nombre": "Name", "Correo corporativo": "Work email", "Me interesa": "I'm interested in", "Más de una línea": "More than one line", "¿Qué quiere lograr? (opcional)": "What do you want to achieve? (optional)", "Enviar solicitud": "Send request", "Al enviar acepta la política de tratamiento de datos de AXD.": "By sending you accept AXD's data-processing policy.", "Recibimos su solicitud. Un especialista le escribirá en menos de un día hábil.": "We received your request. A specialist will write to you within one business day.", "No pudimos enviar la solicitud desde este navegador.": "We couldn't send the request from this browser.", "Escríbanos a": "Write to us at", "Sus datos se usan solo para atender esta solicitud. No compartimos información con terceros. Este formulario está protegido por reCAPTCHA; aplican la": "Your data is used only to handle this request. We do not share information with third parties. This form is protected by reCAPTCHA; Google's", "Política de privacidad": "Privacy Policy", "y los": "and", "Términos del servicio": "Terms of Service", "de Google.": "apply.", "Copiar solicitud": "Copy request", "AXD S.A.S. · Integrador tecnológico. 60 años conectando y transformando organizaciones en Colombia y Latinoamérica.": "AXD S.A.S. · Technology integrator. 60 years connecting and transforming organizations in Colombia and Latin America.", "Bogotá · Cali · Barranquilla · Medellín · Miami · Ciudad de México · Santiago · Quito": "Bogotá · Cali · Barranquilla · Medellín · Miami · Mexico City · Santiago · Quito", "Soluciones": "Solutions", "Atención": "Support", "Reportar actividades sospechosas": "Report suspicious activity", "Quiénes somos": "About us", "Política de privacidad y datos": "Privacy and data policy", "Seguridad de la información": "Information security", "Accesibilidad": "Accessibility", "Principal": "Main", "AXD inicio": "AXD home", "Clientes de referencia": "Reference customers", "Nombre y apellido": "First and last name", "nombre@empresa.com": "name@company.com", "Organización": "Organization", "Ej.: renovar el core antes de 2027; automatizar PQRS; migrar la telefonía a la nube": "E.g.: refresh the core before 2027; automate citizen requests; move telephony to the cloud", "Universidad de primer nivel": "Top-tier university", "resuelto sin intervención humana": "resolved without human intervention", "entrevistas agendadas al mes": "interviews scheduled per month", "mensajes al mes y más de 12.000 respuestas de prospectos": "messages per month and more than 12,000 prospect replies", "Caso en producción": "Case in production", "Mesas de dinero · Trading floor": "Trading floor communications"};
+const I18N_ES={};Object.keys(I18N_EN).forEach(k=>I18N_ES[I18N_EN[k]]=k);
+const ATTRS=['placeholder','alt','aria-label','title'];
+function swapLang(dict){
+  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||['SCRIPT','STYLE'].includes(p.tagName))return NodeFilter.FILTER_REJECT;return NodeFilter.FILTER_ACCEPT}});
+  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  nodes.forEach(n=>{const raw=n.nodeValue,k=raw.trim();if(k&&dict[k]!==undefined)n.nodeValue=raw.replace(k,dict[k])});
+  document.querySelectorAll('*').forEach(el=>ATTRS.forEach(a=>{const v=el.getAttribute(a);if(v&&dict[v]!==undefined)el.setAttribute(a,dict[v])}));
+  document.querySelectorAll('option').forEach(o=>{if(dict[o.text]!==undefined)o.text=dict[o.text]});
 }
-function toast(t){const x=$('toast');x.textContent=t;x.style.display='block';clearTimeout(x._t);x._t=setTimeout(()=>x.style.display='none',2800)}
-function modal(t,body,btns){$('mt').textContent=t;$('mb').innerHTML=body;$('mf').innerHTML=btns;$('mbg').classList.add('on')}
-function cerrar(){$('mbg').classList.remove('on')}
-const none=(a,c)=>a.length?'':`<div class="empty">${c}</div>`;
-
-/* ---------- VISTAS ---------- */
-const V={
-dashboard(){
-  const p=P(),cs=DB.citas.filter(c=>c.pid===p.id),os=DB.ordenes.filter(o=>o.pid===p.id);
-  const hoy=DB.citas.filter(c=>c.f===HOY);
-  return `<div class="cards">
-   <div class="card"><div class="n">${hoy.length}</div><div class="l">Citas de hoy (todas las agendas)</div></div>
-   <div class="card"><div class="n">${cs.filter(c=>c.estado!=='Cancelada'&&c.estado!=='Atendida').length}</div><div class="l">Citas activas del paciente</div></div>
-   <div class="card"><div class="n">${os.filter(o=>o.estado!=='Procesada'&&o.estado!=='Autorizada').length}</div><div class="l">Órdenes pendientes</div></div>
-   <div class="card"><div class="n">${DB.auts.filter(a=>a.pid===p.id&&a.estado==='En trámite').length}</div><div class="l">Autorizaciones en trámite</div></div></div>
-  <div class="grid2">
-   <div class="panel"><h3>Paciente en contexto</h3><div class="body"><div class="kv">
-    <b>Nombre</b><span>${p.nombre}</span><b>Documento</b><span>${p.tipo} ${p.id}</span><b>Edad / Sexo</b><span>${edad(p.nac)} años · ${p.sexo}</span>
-    <b>Estado afiliación</b><span>${badge(p.estado)}</span><b>Alergias</b><span>${p.alergias.map(a=>`<span class="badge b-err">${a}</span>`).join(' ')}</span></div>
-    <div style="margin-top:14px"><button class="btn sm" onclick="go('historia')">Abrir historia clínica</button></div></div></div>
-   <div class="panel"><h3>Agenda de hoy · ${fmt(HOY)}</h3><div class="body">
-    <table><tr><th>Hora</th><th>Paciente</th><th>Servicio</th><th>Estado</th></tr>
-    ${hoy.sort((a,b)=>a.h.localeCompare(b.h)).map(c=>{const pa=DB.pacientes.find(x=>x.id===c.pid);return `<tr><td>${c.h}</td><td>${pa.nombre}</td><td>${c.esp}</td><td>${badge(c.estado)}</td></tr>`}).join('')}</table></div></div>
-  </div>`},
-
-pacientes(){
-  return `<div class="toolbar"><input id="q" placeholder="Buscar por nombre o documento…" oninput="filtrarP()"><button class="btn" onclick="nuevoPaciente()">+ Nuevo paciente</button></div>
-  <div class="panel"><table><thead><tr><th>Documento</th><th>Nombre</th><th>Edad</th><th>Régimen</th><th>Estado</th><th></th></tr></thead><tbody id="tp">${filasP(DB.pacientes)}</tbody></table></div>`},
-historia(){
-  const p=P(),v=p.vitales[0];
-  return `<div class="panel"><h3>Datos del paciente</h3><div class="body"><div class="grid2"><div class="kv">
-   <b>Nombre</b><span>${p.nombre}</span><b>Documento</b><span>${p.tipo} ${p.id}</span><b>Nacimiento</b><span>${fmt(p.nac)} (${edad(p.nac)} años)</span><b>Sexo</b><span>${p.sexo}</span><b>Grupo sanguíneo</b><span>${p.sangre}</span></div>
-   <div class="kv"><b>Teléfono</b><span>${p.tel}</span><b>Dirección</b><span>${p.dir}</span><b>Correo</b><span>${p.email}</span><b>Alergias</b><span>${p.alergias.map(a=>`<span class="badge b-err">${a}</span>`).join(' ')}</span></div></div></div></div>
-  <div class="panel"><h3>Signos vitales ${v?`· ${fmt(v.f)}`:''}<button class="btn sm sec" onclick="nuevoVital()">+ Registrar</button></h3><div class="body">
-   ${v?`<div class="vit"><div><b>${v.ta}</b><span>T.A. mmHg</span></div><div><b>${v.fc}</b><span>FC lpm</span></div><div><b>${v.fr}</b><span>FR rpm</span></div><div><b>${v.temp}°</b><span>Temp °C</span></div><div><b>${v.sat}%</b><span>SatO₂</span></div><div><b>${v.peso}</b><span>Peso kg</span></div><div><b>${(v.peso/Math.pow(v.talla/100,2)).toFixed(1)}</b><span>IMC</span></div></div>`:'<div class="empty">Sin registros</div>'}</div></div>
-  <div class="grid2">
-   <div class="panel"><h3>Diagnósticos (CIE-10)</h3><div class="body"><table><tr><th>Código</th><th>Descripción</th><th>Fecha</th></tr>${p.dx.map(d=>`<tr><td><b>${d.cie}</b></td><td>${d.desc}</td><td>${fmt(d.f)}</td></tr>`).join('')}</table>${none(p.dx,'Sin diagnósticos')}</div></div>
-   <div class="panel"><h3>Evoluciones <button class="btn sm sec" onclick="nuevaEvol()">+ Nueva evolución</button></h3><div class="body">${p.evol.map(e=>`<div class="evo"><small>${fmt(e.f)} · ${e.med}</small><div>${e.txt}</div></div>`).join('')}${none(p.evol,'Sin evoluciones')}</div></div>
-  </div>`},
-citas(){
-  const cs=DB.citas.filter(c=>c.pid===ST.pid).sort((a,b)=>(a.f+a.h).localeCompare(b.f+b.h));
-  return `<div class="toolbar"><button class="btn" onclick="nuevaCita()">+ Asignar cita</button></div>
-  <div class="panel"><table><tr><th>Fecha</th><th>Hora</th><th>Especialidad</th><th>Profesional</th><th>Sede</th><th>Estado</th><th></th></tr>
-  ${cs.map(c=>`<tr><td>${fmt(c.f)}</td><td>${c.h}</td><td>${c.esp}</td><td>${c.med}</td><td>${c.sede}</td><td>${badge(c.estado)}</td><td>
-   ${c.estado==='Programada'?`<button class="btn sm" onclick="setCita(${c.id},'Confirmada')">Confirmar</button> `:''}
-   ${['Programada','Confirmada'].includes(c.estado)?`<button class="btn sm red" onclick="setCita(${c.id},'Cancelada')">Cancelar</button>`:''}
-   ${c.estado==='Confirmada'?`<button class="btn sm sec" onclick="setCita(${c.id},'Atendida')">Atender</button>`:''}</td></tr>`).join('')}</table>${none(cs,'Sin citas')}</div>`},
-ordenes(){
-  const os=DB.ordenes.filter(o=>o.pid===ST.pid);
-  return `<div class="toolbar"><button class="btn" onclick="nuevaOrden()">+ Nueva orden médica</button></div>
-  <div class="panel"><table><tr><th>N°</th><th>Fecha</th><th>Tipo</th><th>Descripción</th><th>Prioridad</th><th>Estado</th><th></th></tr>
-  ${os.map(o=>`<tr><td>OM-${String(o.id).padStart(5,'0')}</td><td>${fmt(o.f)}</td><td>${o.tipo}</td><td>${o.desc}</td><td>${o.prio}</td><td>${badge(o.estado)}</td><td>
-   ${o.estado==='Pendiente'&&o.tipo==='Laboratorio'?`<button class="btn sm" onclick="procesarLab(${o.id})">Procesar muestra</button>`:''}</td></tr>`).join('')}</table>${none(os,'Sin órdenes')}</div>`},
-meds(){
-  const ms=DB.meds.filter(m=>m.pid===ST.pid);
-  return `<div class="toolbar"><button class="btn" onclick="nuevaFormula()">+ Nueva fórmula</button></div>
-  <div class="panel"><table><tr><th>Fecha</th><th>Medicamento</th><th>Posología</th><th>Cant.</th><th>Estado</th><th></th></tr>
-  ${ms.map(m=>`<tr><td>${fmt(m.f)}</td><td><b>${m.nom}</b></td><td>${m.dosis}</td><td>${m.cant}</td><td>${badge(m.estado)}</td><td>${m.estado==='Pendiente'?`<button class="btn sm" onclick="dispensar(${m.id})">Dispensar</button>`:''}</td></tr>`).join('')}</table>${none(ms,'Sin fórmulas')}</div>`},
-labs(){
-  const ls=DB.labs.filter(l=>l.pid===ST.pid);
-  return ls.map(l=>{const o=DB.ordenes.find(x=>x.id===l.oid);return `<div class="panel"><h3>${o.desc} · ${fmt(l.f)}</h3><div class="body"><table><tr><th>Parámetro</th><th>Resultado</th><th>Unidad</th><th>Referencia</th></tr>${l.res.map(r=>`<tr><td>${r[0]}</td><td><b>${r[1]}</b></td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')}</table></div></div>`}).join('')||'<div class="empty">Sin resultados disponibles. Procese una orden de laboratorio desde "Órdenes médicas".</div>'},
-auts(){
-  const as=DB.auts.filter(a=>a.pid===ST.pid);
-  return `<div class="panel"><table><tr><th>Código</th><th>Fecha</th><th>Servicio</th><th>Estado</th><th></th></tr>
-  ${as.map(a=>`<tr><td><b>${a.id}</b></td><td>${fmt(a.f)}</td><td>${a.serv}</td><td>${badge(a.estado)}</td><td>${a.estado==='En trámite'?`<button class="btn sm" onclick="resolverAut('${a.id}','Autorizada')">Aprobar</button> <button class="btn sm red" onclick="resolverAut('${a.id}','Negada')">Negar</button>`:''}</td></tr>`).join('')}</table>${none(as,'Sin autorizaciones')}</div>`},
-afil(){
-  const p=P();
-  return `<div class="panel"><h3>Estado de afiliación</h3><div class="body"><div class="kv">
-   <b>Estado</b><span>${badge(p.estado)}</span><b>Régimen</b><span>${p.regimen}</span><b>Categoría / Nivel</b><span>${p.nivel}</span><b>Tipo de afiliado</b><span>${p.cotizante}</span><b>IPS primaria</b><span>${p.ips}</span></div>
-   ${p.estado==='Suspendido'?'<p style="margin-top:12px;color:var(--err)">⚠ Afiliación suspendida: los servicios requieren validación de derechos.</p>':'<p style="margin-top:12px;color:var(--ok)">✔ Derechos vigentes para la atención.</p>'}</div></div>`}
-};
-
-/* ---------- ACCIONES ---------- */
-function filasP(l){return l.map(p=>`<tr><td>${p.tipo} ${p.id}</td><td><b>${p.nombre}</b></td><td>${edad(p.nac)}</td><td>${p.regimen}</td><td>${badge(p.estado)}</td><td><button class="btn sm" onclick="selP('${p.id}')">Seleccionar</button></td></tr>`).join('')}
-function filtrarP(){const q=$('q').value.toLowerCase();$('tp').innerHTML=filasP(DB.pacientes.filter(p=>p.nombre.toLowerCase().includes(q)||p.id.includes(q)))}
-function selP(id){ST.pid=id;toast('Paciente seleccionado');go('historia')}
-function nuevoPaciente(){
-  modal('Nuevo paciente',`<label>Tipo doc.</label><select id="np_t"><option>CC</option><option>TI</option><option>CE</option><option>RC</option></select><label>Documento</label><input id="np_i"><label>Nombre completo</label><input id="np_n"><label>Fecha nacimiento</label><input id="np_f" type="date"><label>Sexo</label><select id="np_s"><option>Masculino</option><option>Femenino</option></select>`,
-  `<button class="btn sec" onclick="cerrar()">Cancelar</button><button class="btn" onclick="guardarPaciente()">Guardar</button>`)}
-function guardarPaciente(){
-  const i=$('np_i').value.trim(),n=$('np_n').value.trim(),f=$('np_f').value;
-  if(!i||!n||!f)return toast('Complete todos los campos');
-  if(DB.pacientes.some(p=>p.id===i))return toast('Ya existe un paciente con ese documento');
-  DB.pacientes.push({id:i,tipo:$('np_t').value,nombre:n,nac:f,sexo:$('np_s').value,tel:'—',dir:'—',email:'—',regimen:'Contributivo',nivel:'Categoría A',estado:'Activo',cotizante:'Cotizante',ips:'IPS Central – Bogotá',sangre:'—',alergias:['Ninguna conocida'],vitales:[],dx:[],evol:[]});
-  cerrar();toast('Paciente creado');render()}
-function nuevaCita(){
-  modal('Asignar cita',`<label>Especialidad</label><select id="c_e"><option>Medicina General</option><option>Ortopedia y Traumatología</option><option>Fisioterapia</option><option>Cardiología</option><option>Dermatología</option><option>Odontología</option></select><label>Profesional</label><select id="c_m"><option>Dra. Laura Martínez</option><option>Dr. Felipe Ocampo</option><option>Dra. Sofía Navarro</option></select><label>Fecha</label><input id="c_f" type="date" min="${HOY}" value="${HOY}"><label>Hora</label><select id="c_h">${['07:00','08:20','09:40','11:00','14:00','15:20','16:40'].map(h=>`<option>${h}</option>`).join('')}</select><label>Sede</label><select id="c_s"><option>IPS Central</option><option>IPS Norte</option></select>`,
-  `<button class="btn sec" onclick="cerrar()">Cancelar</button><button class="btn" onclick="guardarCita()">Asignar</button>`)}
-function guardarCita(){
-  if(P().estado!=='Activo')return toast('Afiliación no vigente: no se puede asignar');
-  const c={id:++uid,pid:ST.pid,esp:$('c_e').value,med:$('c_m').value,f:$('c_f').value,h:$('c_h').value,estado:'Programada',sede:$('c_s').value};
-  if(DB.citas.some(x=>x.med===c.med&&x.f===c.f&&x.h===c.h&&!['Cancelada'].includes(x.estado)))return toast('Horario no disponible para ese profesional');
-  DB.citas.push(c);cerrar();toast('Cita asignada');render()}
-function setCita(id,e){DB.citas.find(c=>c.id===id).estado=e;toast('Cita '+e.toLowerCase());render()}
-function nuevaOrden(){
-  modal('Nueva orden médica',`<label>Tipo</label><select id="o_t"><option>Laboratorio</option><option>Imágenes</option><option>Procedimiento</option><option>Interconsulta</option></select><label>Descripción</label><input id="o_d" placeholder="Ej: Glicemia en ayunas"><label>Prioridad</label><select id="o_p"><option>Rutina</option><option>Prioritaria</option><option>Urgente</option></select>`,
-  `<button class="btn sec" onclick="cerrar()">Cancelar</button><button class="btn" onclick="guardarOrden()">Generar</button>`)}
-function guardarOrden(){
-  const d=$('o_d').value.trim();if(!d)return toast('Ingrese la descripción');
-  const t=$('o_t').value,req=t!=='Laboratorio';
-  const o={id:DB.ordenes.length+1,pid:ST.pid,tipo:t,desc:d,f:HOY,estado:req?'En autorización':'Pendiente',prio:$('o_p').value};
-  DB.ordenes.push(o);
-  if(req)DB.auts.push({id:'AUT-'+String(740+DB.auts.length).padStart(6,'0'),oid:o.id,pid:ST.pid,serv:d,f:HOY,estado:'En trámite'});
-  cerrar();toast(req?'Orden generada · autorización en trámite':'Orden generada');render()}
-function procesarLab(id){
-  const o=DB.ordenes.find(x=>x.id===id);o.estado='Procesada';
-  const r=n=>(Math.random()*n).toFixed(1);
-  DB.labs.push({id:++uid,oid:id,pid:o.pid,f:HOY,res:[['Resultado principal',r(10),'mg/L','0 – 5'],['Control interno','OK','—','—']]});
-  toast('Muestra procesada · resultado disponible');render()}
-function resolverAut(id,e){
-  const a=DB.auts.find(x=>x.id===id);a.estado=e;
-  const o=DB.ordenes.find(x=>x.id===a.oid);if(o)o.estado=e==='Autorizada'?'Autorizada':'Negada';
-  toast('Autorización '+e.toLowerCase());render()}
-function nuevaFormula(){
-  modal('Nueva fórmula médica',`<label>Medicamento</label><input id="m_n" placeholder="Ej: Naproxeno 500 mg tableta"><label>Posología</label><input id="m_d" placeholder="1 tableta cada 12 horas por 5 días"><label>Cantidad</label><input id="m_c" type="number" min="1" value="10">`,
-  `<button class="btn sec" onclick="cerrar()">Cancelar</button><button class="btn" onclick="guardarFormula()">Prescribir</button>`)}
-function guardarFormula(){
-  const n=$('m_n').value.trim(),d=$('m_d').value.trim();if(!n||!d)return toast('Complete los campos');
-  const al=P().alergias.find(a=>n.toLowerCase().includes(a.split(' ')[0].toLowerCase()));
-  if(al&&al!=='Ninguna')return toast('⚠ ALERTA: posible alergia registrada – '+al);
-  DB.meds.push({id:++uid,pid:ST.pid,nom:n,dosis:d,cant:+$('m_c').value,f:HOY,estado:'Pendiente'});cerrar();toast('Fórmula registrada');render()}
-function dispensar(id){DB.meds.find(m=>m.id===id).estado='Dispensada';toast('Medicamento dispensado');render()}
-function nuevaEvol(){
-  modal('Nueva evolución',`<label>Nota de evolución</label><textarea id="e_t" rows="6"></textarea><label>Diagnóstico CIE-10 (opcional)</label><input id="e_c" placeholder="Código – descripción"><label></label>`,
-  `<button class="btn sec" onclick="cerrar()">Cancelar</button><button class="btn" onclick="guardarEvol()">Guardar</button>`)}
-function guardarEvol(){
-  const t=$('e_t').value.trim();if(!t)return toast('Escriba la nota');
-  const p=P();p.evol.unshift({f:HOY,med:'Dra. Laura Martínez',txt:t});
-  const c=$('e_c').value.trim();if(c){const[a,...b]=c.split(/[-–]/);p.dx.unshift({cie:a.trim().toUpperCase(),desc:b.join('-').trim()||'—',f:HOY})}
-  cerrar();toast('Evolución guardada');render()}
-function nuevoVital(){
-  modal('Registrar signos vitales',`<div class="grid2"><div><label>T.A.</label><input id="v_ta" value="120/80"></div><div><label>FC</label><input id="v_fc" type="number" value="72"></div><div><label>FR</label><input id="v_fr" type="number" value="16"></div><div><label>Temp °C</label><input id="v_t" type="number" step="0.1" value="36.6"></div><div><label>SatO₂ %</label><input id="v_s" type="number" value="98"></div><div><label>Peso kg</label><input id="v_p" type="number" value="70"></div></div><label>Talla cm</label><input id="v_h" type="number" value="170">`,
-  `<button class="btn sec" onclick="cerrar()">Cancelar</button><button class="btn" onclick="guardarVital()">Guardar</button>`)}
-function guardarVital(){
-  P().vitales.unshift({f:HOY,ta:$('v_ta').value,fc:+$('v_fc').value,fr:+$('v_fr').value,temp:+$('v_t').value,sat:+$('v_s').value,peso:+$('v_p').value,talla:+$('v_h').value});
-  cerrar();toast('Signos vitales registrados');render()}
-render();
+let curLang='es';
+function setLang(l){
+  if(l===curLang)return;
+  swapLang(l==='en'?I18N_EN:I18N_ES);curLang=l;document.documentElement.lang=l;
+  document.querySelectorAll('.lang-btn').forEach(b=>{const on=b.dataset.lang===l;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on)});
+  try{localStorage.setItem('axd-lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang-btn').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+if(location.hash==='#en')setLang('en');else{try{const saved=localStorage.getItem('axd-lang');if(saved==='en')setLang('en')}catch(e){}}
+/* Menús por toque en tablet/celular */
+const touch=window.matchMedia('(hover: none)').matches;
+if(touch){menu.querySelectorAll(':scope>div>button[aria-haspopup]').forEach(b=>{b.addEventListener('click',ev=>{const d=b.parentElement;const was=d.classList.contains('open');menu.querySelectorAll(':scope>div.open').forEach(x=>x.classList.remove('open'));if(!was)d.classList.add('open')})});
+  document.addEventListener('click',ev=>{if(!menu.contains(ev.target))menu.querySelectorAll(':scope>div.open').forEach(x=>x.classList.remove('open'))})}
 </script>
+
 </body>
-</html>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl499980'},{'dcenter':'p3'},{'cp_id':'9854977'},{'cp_cache':''},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
