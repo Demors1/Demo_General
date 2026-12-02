@@ -9,64 +9,31 @@
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800;900&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#070b17;
-    --surface:rgba(255,255,255,.035);
-    --surface-2:rgba(255,255,255,.06);
-    --line:rgba(255,255,255,.08);
-    --line-2:rgba(255,255,255,.16);
-    --text:#f5f7fc;
-    --muted:#8f9ab5;
-    --gold:#e2bd6a;
-    --gold-2:#f6dc9b;
-    --gold-glow:rgba(226,189,106,.35);
-    --blue:#4b6bff;
-    --r-lg:28px;
-    --r-md:18px;
-    --ease:cubic-bezier(.22,1,.36,1);
+    --bg:#070b17;--surface:rgba(255,255,255,.035);--surface-2:rgba(255,255,255,.06);
+    --line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.16);
+    --text:#f5f7fc;--muted:#8f9ab5;--gold:#e2bd6a;--gold-2:#f6dc9b;--gold-glow:rgba(226,189,106,.35);
+    --blue:#4b6bff;--r-lg:28px;--r-md:18px;--ease:cubic-bezier(.22,1,.36,1);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:100%}
-  body{
-    font-family:'Red Hat Display',system-ui,sans-serif;background:var(--bg);color:var(--text);
-    -webkit-font-smoothing:antialiased;overflow:hidden;
-  }
+  body{font-family:'Red Hat Display',system-ui,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;overflow:hidden}
   button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
   input{font-family:inherit}
 
-  /* ---------- Fondo aurora ---------- */
   .aurora{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
   .aurora i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.55;animation:float 18s ease-in-out infinite}
   .aurora i:nth-child(1){width:560px;height:560px;background:radial-gradient(circle,#e2bd6a,transparent 65%);top:-160px;right:-120px;opacity:.28}
   .aurora i:nth-child(2){width:620px;height:620px;background:radial-gradient(circle,#3550e8,transparent 65%);bottom:-240px;left:-180px;animation-delay:-6s;opacity:.4}
   .aurora i:nth-child(3){width:380px;height:380px;background:radial-gradient(circle,#7a4bff,transparent 65%);top:40%;left:45%;animation-delay:-12s;opacity:.18}
-  .aurora::after{
-    content:"";position:absolute;inset:0;
-    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-    background-size:56px 56px;
-    mask-image:radial-gradient(ellipse at 50% 40%,#000 0%,transparent 70%);
-    -webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 0%,transparent 70%);
-    opacity:.5;
-  }
+  .aurora::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 40%,#000 0%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 0%,transparent 70%);opacity:.5}
   @keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,-30px) scale(1.08)}}
 
-  .brand{
-    font-weight:900;letter-spacing:-.04em;font-size:28px;line-height:1;
-    background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,#b8923a);
-    -webkit-background-clip:text;background-clip:text;color:transparent;
-  }
-  .chip{
-    display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
-    color:var(--gold-2);padding:7px 14px;border-radius:999px;border:1px solid rgba(226,189,106,.3);background:rgba(226,189,106,.08);
-  }
+  .brand{font-weight:900;letter-spacing:-.04em;font-size:28px;line-height:1;background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,#b8923a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .chip{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-2);padding:7px 14px;border-radius:999px;border:1px solid rgba(226,189,106,.3);background:rgba(226,189,106,.08)}
   .dot{width:7px;height:7px;border-radius:50%;background:#43e39b;box-shadow:0 0 0 0 rgba(67,227,155,.6);animation:pulse 2s infinite}
   @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(67,227,155,0)}100%{box-shadow:0 0 0 0 rgba(67,227,155,0)}}
 
-  .btn{
-    position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;
-    background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#18130a;font-weight:800;font-size:15px;
-    padding:16px 24px;border-radius:14px;transition:transform .3s var(--ease),box-shadow .3s;
-    box-shadow:0 10px 30px -8px var(--gold-glow),inset 0 1px 0 rgba(255,255,255,.5);
-  }
+  .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#18130a;font-weight:800;font-size:15px;padding:16px 24px;border-radius:14px;transition:transform .3s var(--ease),box-shadow .3s;box-shadow:0 10px 30px -8px var(--gold-glow),inset 0 1px 0 rgba(255,255,255,.5)}
   .btn:hover{transform:translateY(-2px);box-shadow:0 18px 40px -8px var(--gold-glow),inset 0 1px 0 rgba(255,255,255,.5)}
   .btn:active{transform:scale(.98)}
   .btn svg{width:18px;height:18px;transition:transform .3s var(--ease)}
@@ -75,32 +42,18 @@
   /* ================= LOGIN ================= */
   #login{position:relative;z-index:1;height:100vh;display:grid;place-items:center;padding:24px;overflow:auto}
   .login-wrap{width:100%;max-width:1080px;display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
-  .hero h1{
-    font-size:clamp(38px,5.2vw,68px);line-height:1.02;font-weight:800;letter-spacing:-.04em;margin:22px 0;
-  }
-  .hero h1 span{
-    background:linear-gradient(120deg,var(--gold-2),var(--gold) 50%,#fff 110%);
-    -webkit-background-clip:text;background-clip:text;color:transparent;
-  }
+  .hero h1{font-size:clamp(38px,5.2vw,68px);line-height:1.02;font-weight:800;letter-spacing:-.04em;margin:22px 0}
+  .hero h1 span{background:linear-gradient(120deg,var(--gold-2),var(--gold) 50%,#fff 110%);-webkit-background-clip:text;background-clip:text;color:transparent}
   .hero p{color:#b4bdd3;font-size:17px;line-height:1.65;max-width:470px}
   .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
   .pills span{font-size:13px;font-weight:600;color:#cdd4e6;padding:9px 16px;border-radius:999px;border:1px solid var(--line-2);background:var(--surface)}
-
-  .glass{
-    background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
-    border:1px solid var(--line-2);backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);
-    box-shadow:0 40px 100px -20px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.12);
-  }
+  .glass{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.025));border:1px solid var(--line-2);backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);box-shadow:0 40px 100px -20px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.12)}
   .login-card{border-radius:var(--r-lg);padding:40px}
   .login-card h2{font-size:28px;font-weight:800;letter-spacing:-.02em;margin:18px 0 6px}
   .login-card .sub{color:var(--muted);font-size:14.5px;margin-bottom:28px}
   .field{position:relative;margin-bottom:14px}
-  .field input{
-    width:100%;padding:24px 16px 10px;border-radius:14px;border:1px solid var(--line-2);background:rgba(7,11,23,.55);
-    color:var(--text);font-size:15px;outline:none;transition:.25s;
-  }
+  .field input{width:100%;padding:24px 16px 10px;border-radius:14px;border:1px solid var(--line-2);background:rgba(7,11,23,.55);color:var(--text);font-size:15px;outline:none;transition:.25s}
   .field label{position:absolute;left:16px;top:17px;font-size:14px;color:var(--muted);pointer-events:none;transition:.2s var(--ease);transform-origin:left}
-  .field input:focus,.field input:not(:placeholder-shown){padding-top:24px}
   .field input:focus + label,.field input:not(:placeholder-shown) + label{transform:translateY(-10px) scale(.78);color:var(--gold)}
   .field input:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(226,189,106,.14)}
   .login-card .btn{width:100%;margin-top:10px}
@@ -118,11 +71,7 @@
   .side-top{display:flex;align-items:center;justify-content:space-between;padding:4px 10px 24px}
   .tag{font-size:10px;font-weight:800;letter-spacing:.14em;color:var(--gold-2);padding:5px 9px;border-radius:7px;background:rgba(226,189,106,.12);border:1px solid rgba(226,189,106,.25)}
   .nav-label{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 12px 10px}
-
-  .nav-item{
-    width:100%;display:flex;align-items:center;gap:13px;padding:12px 12px;border-radius:16px;text-align:left;
-    font-size:14.5px;font-weight:700;color:#d6dcec;border:1px solid transparent;transition:.25s var(--ease);position:relative;
-  }
+  .nav-item{width:100%;display:flex;align-items:center;gap:13px;padding:12px;border-radius:16px;text-align:left;font-size:14.5px;font-weight:700;color:#d6dcec;border:1px solid transparent;transition:.25s var(--ease);position:relative}
   .nav-item:hover{background:var(--surface-2);transform:translateX(2px)}
   .ico{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--surface-2);border:1px solid var(--line);color:var(--gold-2);transition:.25s}
   .ico svg{width:18px;height:18px}
@@ -131,22 +80,17 @@
   .nav-item.active{background:linear-gradient(135deg,rgba(226,189,106,.2),rgba(226,189,106,.06));border-color:rgba(226,189,106,.4);color:#fff}
   .nav-item.active .ico,.nav-group.has-active > .nav-item .ico{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#18130a;border-color:transparent;box-shadow:0 6px 18px -4px var(--gold-glow)}
   .nav-group.has-active > .nav-item{color:#fff}
-
   .submenu{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
   .submenu > div{overflow:hidden}
   .nav-group.open .submenu{grid-template-rows:1fr}
   .sub-list{padding:6px 0 8px 31px;position:relative;display:flex;flex-direction:column;gap:3px}
   .sub-list::before{content:"";position:absolute;left:30px;top:6px;bottom:14px;width:1px;background:var(--line-2)}
-  .sub-item{
-    position:relative;margin-left:14px;width:calc(100% - 14px);text-align:left;padding:11px 14px;border-radius:12px;
-    font-size:13.5px;font-weight:600;color:var(--muted);transition:.25s var(--ease);display:flex;align-items:center;justify-content:space-between;
-  }
+  .sub-item{position:relative;margin-left:14px;width:calc(100% - 14px);text-align:left;padding:11px 14px;border-radius:12px;font-size:13.5px;font-weight:600;color:var(--muted);transition:.25s var(--ease);display:flex;align-items:center;justify-content:space-between}
   .sub-item::before{content:"";position:absolute;left:-14px;top:50%;width:10px;height:1px;background:var(--line-2)}
   .sub-item kbd{font-family:'Red Hat Mono',monospace;font-size:10.5px;color:var(--muted);border:1px solid var(--line-2);border-radius:6px;padding:2px 6px;opacity:.7}
   .sub-item:hover{color:var(--text);background:var(--surface-2)}
   .sub-item.active{color:#18130a;background:linear-gradient(135deg,var(--gold-2),var(--gold));font-weight:800;box-shadow:0 8px 20px -6px var(--gold-glow)}
   .sub-item.active kbd{color:#18130a;border-color:rgba(24,19,10,.3)}
-
   .side-foot{margin-top:auto;padding:14px;border-radius:18px;background:var(--surface);border:1px solid var(--line);display:flex;align-items:center;gap:12px}
   .avatar{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;flex:none;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#18130a;font-weight:900}
   .who{min-width:0;flex:1}
@@ -164,25 +108,16 @@
   .crumbs b{color:var(--text)}
   .crumbs .sep{opacity:.4}
   .env{margin-left:auto}
-
   .content{flex:1;min-height:0;padding:28px;display:flex;flex-direction:column;overflow-y:auto}
 
-  /* Bienvenida / bento */
+  /* Bienvenida */
   .welcome{max-width:980px;width:100%;margin:auto}
   .welcome h1{font-size:clamp(30px,3.6vw,50px);font-weight:800;letter-spacing:-.04em;line-height:1.04;margin:18px 0 12px}
   .welcome h1 span{background:linear-gradient(120deg,var(--gold-2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
   .welcome > p{color:#aab4cc;font-size:16px;max-width:520px;line-height:1.6}
   .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:34px}
-  .tile{
-    --mx:50%;--my:50%;
-    position:relative;text-align:left;padding:24px;border-radius:24px;border:1px solid var(--line-2);overflow:hidden;
-    background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));
-    transition:transform .4s var(--ease),border-color .3s;min-height:158px;display:flex;flex-direction:column;
-  }
-  .tile::before{
-    content:"";position:absolute;inset:0;opacity:0;transition:opacity .3s;
-    background:radial-gradient(360px circle at var(--mx) var(--my),rgba(226,189,106,.2),transparent 60%);
-  }
+  .tile{--mx:50%;--my:50%;position:relative;text-align:left;padding:24px;border-radius:24px;border:1px solid var(--line-2);overflow:hidden;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));transition:transform .4s var(--ease),border-color .3s;min-height:158px;display:flex;flex-direction:column}
+  .tile::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .3s;background:radial-gradient(360px circle at var(--mx) var(--my),rgba(226,189,106,.2),transparent 60%)}
   .tile:hover{transform:translateY(-4px);border-color:rgba(226,189,106,.5)}
   .tile:hover::before{opacity:1}
   .tile > *{position:relative}
@@ -198,40 +133,98 @@
   .t4 h3{margin:0 0 4px}
   .t4 .txt{flex:1}
 
-  /* Panel chat */
+  /* ================= PANEL: celular + AXEL ================= */
   .panel{display:none;flex:1;min-height:0;flex-direction:column;animation:panelIn .5s var(--ease)}
   .panel.show{display:flex}
   @keyframes panelIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-  .panel-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
-  .panel-head h2{font-size:30px;font-weight:800;letter-spacing:-.03em;margin:10px 0 4px}
-  .panel-head p{color:var(--muted);font-size:14.5px}
+  .panel-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:14px;flex-wrap:wrap}
+  .panel-head h2{font-size:28px;font-weight:800;letter-spacing:-.03em;margin:8px 0 3px}
+  .panel-head p{color:var(--muted);font-size:14px}
   .live{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;color:#bfeed7;padding:8px 14px;border-radius:999px;background:rgba(67,227,155,.08);border:1px solid rgba(67,227,155,.25)}
-  .chat-shell{
-    flex:1;min-height:440px;position:relative;border-radius:24px;overflow:hidden;
-    background:rgba(255,255,255,.04);border:1px solid var(--line-2);
-    box-shadow:0 30px 80px -30px rgba(0,0,0,.8);
+
+  .stage{flex:1;min-height:0;display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,80px);align-items:center;justify-items:center}
+
+  /* Celular virtual */
+  .phone{
+    --h:clamp(560px,calc(100vh - 250px),860px);
+    height:var(--h);aspect-ratio:9/19;position:relative;border-radius:58px;padding:13px;
+    background:linear-gradient(145deg,#2b3150,#0c0f1d 40%,#1b2038);
+    box-shadow:0 0 0 2px #3a4166,0 0 0 5px #0a0d18,0 50px 90px -20px rgba(0,0,0,.85),0 0 90px -20px var(--gold-glow),inset 0 0 0 2px rgba(255,255,255,.06);
+    animation:phoneIn .8s var(--ease);
   }
-  .chat-shell > div[id^="mindx-widget"]{width:100%;height:100%;min-height:440px}
-  .chat-loading{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;color:var(--muted);font-size:13.5px;font-weight:600}
+  @keyframes phoneIn{from{opacity:0;transform:translateY(30px) rotate(-1.5deg)}to{opacity:1;transform:none}}
+  .phone::before,.phone::after{content:"";position:absolute;width:4px;background:#3a4166;border-radius:3px}
+  .phone::before{left:-7px;top:130px;height:56px;box-shadow:0 74px 0 #3a4166}
+  .phone::after{right:-7px;top:170px;height:84px}
+  .screen{position:relative;height:100%;border-radius:46px;overflow:hidden;background:#0b1020;display:flex;flex-direction:column;isolation:isolate}
+  .island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:92px;height:26px;border-radius:20px;background:#000;z-index:5}
+  .island::after{content:"";position:absolute;right:9px;top:8px;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle,#2a3a7a,#0a0d1c)}
+  .status{display:flex;justify-content:space-between;align-items:center;padding:14px 26px 6px;font-size:12.5px;font-weight:700;z-index:4;background:linear-gradient(#10172f,#0d1329)}
+  .status .sig{display:flex;gap:5px;align-items:center}
+  .status svg{width:16px;height:12px}
+  .app-head{display:flex;align-items:center;gap:11px;padding:16px 18px 12px;background:linear-gradient(#0d1329,#0f1630);border-bottom:1px solid var(--line)}
+  .app-head .avatar{width:36px;height:36px;border-radius:12px;font-size:13px}
+  .app-head b{display:block;font-size:14px;font-weight:800}
+  .app-head span{font-size:11px;color:#8fe9be;display:flex;align-items:center;gap:6px}
+  .app-head span::before{content:"";width:6px;height:6px;border-radius:50%;background:#43e39b}
+  .chat-shell{flex:1;min-height:0;position:relative;background:#fff}
+  .chat-shell > div[id^="mindx-widget"]{width:100%;height:100%}
+  .chat-shell iframe{width:100%!important;height:100%!important;border:0}
+  .chat-loading{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;color:var(--muted);font-size:13.5px;font-weight:600;background:#0b1020}
   .chat-loading div{display:flex;flex-direction:column;align-items:center;gap:14px}
   .chat-loading .spin{border-color:rgba(255,255,255,.15);border-top-color:var(--gold);width:26px;height:26px}
   .chat-loading.hide{display:none}
+  .home-bar{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);width:120px;height:4px;border-radius:4px;background:rgba(0,0,0,.35);z-index:5;pointer-events:none}
+
+  /* AXEL */
+  .axel-zone{position:relative;width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0}
+  .bubble{position:relative;max-width:300px;padding:16px 20px;border-radius:22px 22px 22px 6px;font-size:15px;font-weight:600;line-height:1.45;color:#f3f5fb;background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid var(--line-2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 50px -20px rgba(0,0,0,.7);transition:opacity .35s,transform .35s var(--ease);margin-bottom:6px;align-self:flex-start;margin-left:8%}
+  .bubble.swap{opacity:0;transform:translateY(8px)}
+  .bubble small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:5px}
+  .bubble::after{content:"";position:absolute;left:26px;bottom:-9px;width:16px;height:16px;transform:rotate(45deg);background:rgba(255,255,255,.07);border-right:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+  .axel{width:min(100%,320px);height:auto;max-height:calc(100vh - 460px);min-height:230px;overflow:visible;cursor:pointer;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))}
+  .axel *{transform-box:fill-box}
+  .a-float{animation:aFloat 4.2s ease-in-out infinite}
+  @keyframes aFloat{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-16px) rotate(1.2deg)}}
+  .a-shadow{animation:aShadow 4.2s ease-in-out infinite;transform-origin:center}
+  @keyframes aShadow{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(.72);opacity:.28}}
+  .a-flame{transform-origin:50% 0;animation:aFlame .35s ease-in-out infinite alternate}
+  @keyframes aFlame{from{transform:scaleY(.8) scaleX(.95);opacity:.8}to{transform:scaleY(1.25) scaleX(1.05);opacity:1}}
+  .a-eye{transform-origin:center;animation:aBlink 5s infinite}
+  @keyframes aBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+  .a-eyes{transform:translate(var(--ex,0px),var(--ey,0px));transition:transform .12s linear}
+  .a-wave{transform-origin:18% 12%;animation:aWave 2.4s ease-in-out infinite}
+  @keyframes aWave{0%,55%,100%{transform:rotate(0)}62%{transform:rotate(-38deg)}70%{transform:rotate(8deg)}78%{transform:rotate(-38deg)}86%{transform:rotate(4deg)}}
+  .a-arm-l{transform-origin:85% 12%;animation:aSwing 4.2s ease-in-out infinite}
+  @keyframes aSwing{0%,100%{transform:rotate(4deg)}50%{transform:rotate(-8deg)}}
+  .a-ant{transform-origin:50% 100%;animation:aAnt 2.6s ease-in-out infinite}
+  @keyframes aAnt{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+  .a-bulb{animation:aBulb 1.4s ease-in-out infinite}
+  @keyframes aBulb{0%,100%{opacity:.55}50%{opacity:1}}
+  .a-core{transform-origin:center;animation:aCore 1.6s ease-in-out infinite}
+  @keyframes aCore{0%,100%{transform:scale(.85);opacity:.7}50%{transform:scale(1.15);opacity:1}}
+  .a-spark{animation:aSpark 3.4s ease-in-out infinite}
+  .a-spark:nth-of-type(2){animation-delay:-1.1s}.a-spark:nth-of-type(3){animation-delay:-2.2s}
+  @keyframes aSpark{0%,100%{transform:translateY(0);opacity:.2}50%{transform:translateY(-14px);opacity:1}}
+  .axel.hop .a-float{animation:aHop .7s var(--ease)}
+  @keyframes aHop{0%{transform:translateY(0) rotate(0)}40%{transform:translateY(-40px) rotate(360deg)}100%{transform:translateY(0) rotate(360deg)}}
 
   .scrim{display:none}
   ::-webkit-scrollbar{width:8px;height:8px}
   ::-webkit-scrollbar-thumb{background:rgba(255,255,255,.12);border-radius:8px}
 
+  @media (max-height:760px){.phone{--h:clamp(500px,calc(100vh - 220px),860px)}.panel-head p{display:none}}
+  @media (max-width:1180px){.stage{grid-template-columns:1fr}.axel-zone{display:none}}
   @media (max-width:980px){
-    .login-wrap{grid-template-columns:1fr}
-    .hero{display:none}
+    .login-wrap{grid-template-columns:1fr}.hero{display:none}
     #app{grid-template-columns:1fr;padding:10px}
     aside{position:fixed;z-index:30;left:10px;top:10px;bottom:10px;width:290px;transform:translateX(-120%);transition:transform .4s var(--ease);background:#0d1326}
     body.menu-open aside{transform:none}
     body.menu-open .scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(4px);z-index:20}
     .burger{display:block}
     .topbar{padding:14px 16px}.content{padding:18px 16px}
-    .t1,.t2,.t3{grid-column:span 6}
-    .env{display:none}
+    .t1,.t2,.t3{grid-column:span 6}.env{display:none}
+    .phone{--h:clamp(520px,calc(100vh - 230px),760px)}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -248,19 +241,12 @@
       <p>Explore el entorno demo para partners y pruebe en vivo los discovery de PQRS, Cobranza, Tutelas y validación documental.</p>
       <div class="pills"><span>PQRS</span><span>Cobranza</span><span>Tutelas</span><span>Validación documental</span></div>
     </div>
-
     <form class="glass login-card" id="loginForm" autocomplete="off">
       <span class="chip"><span class="dot"></span>Portal Partners</span>
       <h2>Bienvenido de nuevo</h2>
       <p class="sub">Ingrese al entorno demo. Cualquier credencial es válida.</p>
-      <div class="field">
-        <input id="user" type="email" placeholder=" " value="partner@demo.com" required>
-        <label for="user">Correo corporativo</label>
-      </div>
-      <div class="field">
-        <input id="pass" type="password" placeholder=" " value="demo1234" required>
-        <label for="pass">Contraseña</label>
-      </div>
+      <div class="field"><input id="user" type="email" placeholder=" " value="partner@demo.com" required><label for="user">Correo corporativo</label></div>
+      <div class="field"><input id="pass" type="password" placeholder=" " value="demo1234" required><label for="pass">Contraseña</label></div>
       <button class="btn" type="submit" id="loginBtn"><span id="loginTxt">Ingresar al demo</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </button>
@@ -272,33 +258,24 @@
 <!-- ================= ENTORNO DEMO ================= -->
 <div id="app">
   <aside class="glass">
-    <div class="side-top">
-      <div class="brand">AXD</div>
-      <span class="tag">PARTNERS</span>
-    </div>
-
+    <div class="side-top"><div class="brand">AXD</div><span class="tag">PARTNERS</span></div>
     <div class="nav-label">Soluciones</div>
-
     <div class="nav-group" id="grpDiscovery">
       <button class="nav-item" id="btnDiscovery" aria-expanded="false">
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
         Discoverys
         <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
       </button>
-      <div class="submenu"><div>
-        <div class="sub-list">
-          <button class="sub-item" data-chat="pqrs">Discovery de PQRS <kbd>1</kbd></button>
-          <button class="sub-item" data-chat="cobranza">Discovery de Cobranza <kbd>2</kbd></button>
-          <button class="sub-item" data-chat="tutelas">Discovery de Tutelas <kbd>3</kbd></button>
-        </div>
-      </div></div>
+      <div class="submenu"><div><div class="sub-list">
+        <button class="sub-item" data-chat="pqrs">Discovery de PQRS <kbd>1</kbd></button>
+        <button class="sub-item" data-chat="cobranza">Discovery de Cobranza <kbd>2</kbd></button>
+        <button class="sub-item" data-chat="tutelas">Discovery de Tutelas <kbd>3</kbd></button>
+      </div></div></div>
     </div>
-
     <button class="nav-item" id="btnValidar" data-chat="validar" style="margin-top:6px">
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="m9 14 2 2 4-4"/></svg></span>
       Validar Documento
     </button>
-
     <div class="side-foot">
       <div class="avatar" id="avatar">P</div>
       <div class="who"><b id="whoName">partner@demo.com</b><span>Partner · Demo</span></div>
@@ -321,7 +298,6 @@
         <span class="chip">Entorno demo</span>
         <h1>Elija un discovery y <span>comience a conversar.</span></h1>
         <p>Cada módulo abre su propio canal de chat con el agente de IA, listo para probar.</p>
-
         <div class="bento">
           <button class="tile t1" data-chat="pqrs">
             <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
@@ -346,139 +322,205 @@
         </div>
       </div>
 
-      <section class="panel" data-panel="pqrs">
-        <div class="panel-head"><div><span class="chip">Discoverys</span><h2>Discovery de PQRS</h2><p>Converse con el agente de peticiones, quejas, reclamos y sugerencias.</p></div><span class="live"><span class="dot"></span>Agente en línea</span></div>
-        <div class="chat-shell"><div id="mindx-widget-f1b53f96-pqrs"></div><div class="chat-loading"><div><span class="spin"></span>Conectando con el agente…</div></div></div>
-      </section>
-      <section class="panel" data-panel="cobranza">
-        <div class="panel-head"><div><span class="chip">Discoverys</span><h2>Discovery de Cobranza</h2><p>Converse con el agente de gestión de cobranza.</p></div><span class="live"><span class="dot"></span>Agente en línea</span></div>
-        <div class="chat-shell"><div id="mindx-widget-f1b53f96-cobranza"></div><div class="chat-loading"><div><span class="spin"></span>Conectando con el agente…</div></div></div>
-      </section>
-      <section class="panel" data-panel="tutelas">
-        <div class="panel-head"><div><span class="chip">Discoverys</span><h2>Discovery de Tutelas</h2><p>Converse con el agente de atención de tutelas.</p></div><span class="live"><span class="dot"></span>Agente en línea</span></div>
-        <div class="chat-shell"><div id="mindx-widget-f1b53f96-tutelas"></div><div class="chat-loading"><div><span class="spin"></span>Conectando con el agente…</div></div></div>
-      </section>
-      <section class="panel" data-panel="validar">
-        <div class="panel-head"><div><span class="chip">Validación</span><h2>Validar Documento Discovery</h2><p>Converse con el agente para validar sus documentos.</p></div><span class="live"><span class="dot"></span>Agente en línea</span></div>
-        <div class="chat-shell"><div id="mindx-widget-f1b53f96-validar"></div><div class="chat-loading"><div><span class="spin"></span>Conectando con el agente…</div></div></div>
-      </section>
+      <!-- Paneles: celular + AXEL (se rellenan con las plantillas de abajo) -->
+      <section class="panel" data-panel="pqrs" data-title="Discovery de PQRS" data-sub="Converse con el agente de peticiones, quejas, reclamos y sugerencias." data-chip="Discoverys" data-agent="Agente PQRS"></section>
+      <section class="panel" data-panel="cobranza" data-title="Discovery de Cobranza" data-sub="Converse con el agente de gestión de cobranza." data-chip="Discoverys" data-agent="Agente Cobranza"></section>
+      <section class="panel" data-panel="tutelas" data-title="Discovery de Tutelas" data-sub="Converse con el agente de atención de tutelas." data-chip="Discoverys" data-agent="Agente Tutelas"></section>
+      <section class="panel" data-panel="validar" data-title="Validar Documento Discovery" data-sub="Converse con el agente para validar sus documentos." data-chip="Validación" data-agent="Agente Documental"></section>
     </div>
   </main>
 </div>
+
+<!-- Plantilla del panel -->
+<template id="tplPanel">
+  <div class="panel-head"><div><span class="chip"></span><h2></h2><p></p></div><span class="live"><span class="dot"></span>Agente en línea</span></div>
+  <div class="stage">
+    <div class="phone" aria-label="Celular virtual con el chat">
+      <div class="screen">
+        <div class="island"></div>
+        <div class="status"><span class="clock">9:41</span>
+          <span class="sig"><svg viewBox="0 0 16 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="4.3" y="5.5" width="3" height="6.5" rx="1"/><rect x="8.6" y="3" width="3" height="9" rx="1"/><rect x="13" y="0" width="3" height="12" rx="1"/></svg>
+          <svg viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.2"><rect x=".6" y=".6" width="21" height="10.8" rx="3.2"/><rect x="2.4" y="2.4" width="14" height="7.2" rx="1.6" fill="currentColor" stroke="none"/><path d="M24 4v4" stroke-linecap="round"/></svg></span></div>
+        <div class="app-head"><div class="avatar">AXD</div><div><b class="agent"></b><span>En línea ahora</span></div></div>
+        <div class="chat-shell"><div class="mx"></div><div class="chat-loading"><div><span class="spin"></span>Conectando con el agente…</div></div></div>
+        <div class="home-bar"></div>
+      </div>
+    </div>
+    <div class="axel-zone"><div class="bubble"><small>AXEL</small><span class="msg"></span></div><div class="axel-slot"></div></div>
+  </div>
+</template>
+
+<!-- Robot AXEL -->
+<template id="tplAxel">
+<svg class="axel" viewBox="0 0 300 380" role="img" aria-label="AXEL, el robot asistente">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc9b"/><stop offset=".55" stop-color="#e2bd6a"/><stop offset="1" stop-color="#a98230"/></linearGradient>
+    <linearGradient id="gDark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4270"/><stop offset="1" stop-color="#121733"/></linearGradient>
+    <radialGradient id="gFlame" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#fff2c8"/><stop offset=".4" stop-color="#e2bd6a"/><stop offset="1" stop-color="#4b6bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gEye" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#9fd0ff"/><stop offset="1" stop-color="#4b6bff"/></radialGradient>
+  </defs>
+  <ellipse class="a-shadow" cx="150" cy="365" rx="62" ry="9" fill="#000"/>
+  <circle class="a-spark" cx="40" cy="160" r="4" fill="#e2bd6a"/>
+  <circle class="a-spark" cx="266" cy="120" r="3" fill="#9fd0ff"/>
+  <circle class="a-spark" cx="256" cy="250" r="4" fill="#e2bd6a"/>
+  <g class="a-float">
+    <!-- llama -->
+    <path class="a-flame" d="M126 292h48l-10 58q-14 12-28 0z" fill="url(#gFlame)"/>
+    <!-- brazo izquierdo -->
+    <g class="a-arm-l"><rect x="62" y="172" width="26" height="78" rx="13" fill="url(#gDark)" stroke="#e2bd6a" stroke-opacity=".5"/><circle cx="75" cy="256" r="15" fill="url(#gGold)"/></g>
+    <!-- cuerpo -->
+    <rect x="94" y="160" width="112" height="134" rx="44" fill="url(#gGold)"/>
+    <rect x="106" y="174" width="88" height="70" rx="30" fill="#0b1020" stroke="#18130a" stroke-width="2"/>
+    <circle class="a-core" cx="150" cy="198" r="13" fill="#9fd0ff"/>
+    <circle cx="150" cy="198" r="6" fill="#fff"/>
+    <text x="150" y="236" text-anchor="middle" font-family="Red Hat Display,sans-serif" font-weight="900" font-size="15" letter-spacing="2" fill="#e2bd6a">AXEL</text>
+    <rect x="124" y="258" width="52" height="8" rx="4" fill="#18130a" opacity=".35"/>
+    <!-- brazo derecho (saluda) -->
+    <g class="a-wave"><rect x="212" y="172" width="26" height="78" rx="13" fill="url(#gDark)" stroke="#e2bd6a" stroke-opacity=".5"/><circle cx="225" cy="256" r="15" fill="url(#gGold)"/></g>
+    <!-- cuello y cabeza -->
+    <rect x="132" y="146" width="36" height="22" rx="8" fill="#232a52"/>
+    <g class="a-ant"><rect x="147" y="14" width="6" height="34" rx="3" fill="#e2bd6a"/><circle class="a-bulb" cx="150" cy="12" r="9" fill="#ff8f6b"/></g>
+    <rect x="62" y="84" width="14" height="40" rx="7" fill="url(#gGold)"/><rect x="224" y="84" width="14" height="40" rx="7" fill="url(#gGold)"/>
+    <rect x="70" y="44" width="160" height="112" rx="46" fill="url(#gDark)" stroke="url(#gGold)" stroke-width="3"/>
+    <rect x="86" y="62" width="128" height="68" rx="30" fill="#060914"/>
+    <g class="a-eyes">
+      <ellipse class="a-eye" cx="122" cy="96" rx="14" ry="17" fill="url(#gEye)"/>
+      <ellipse class="a-eye" cx="178" cy="96" rx="14" ry="17" fill="url(#gEye)"/>
+    </g>
+    <path d="M135 118q15 10 30 0" fill="none" stroke="#e2bd6a" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="100" cy="116" r="5" fill="#ff8f6b" opacity=".35"/><circle cx="200" cy="116" r="5" fill="#ff8f6b" opacity=".35"/>
+  </g>
+</svg>
+</template>
 
 <script src="https://mindx.work/embed-chat/mindx-chat.js"></script>
 <script>
 (function(){
   const $ = (s,r=document)=>r.querySelector(s);
   const $$ = (s,r=document)=>[...r.querySelectorAll(s)];
-  const TITLES = {
-    pqrs:['Discoverys','Discovery de PQRS'],
-    cobranza:['Discoverys','Discovery de Cobranza'],
-    tutelas:['Discoverys','Discovery de Tutelas'],
-    validar:['Validar Documento Discovery']
-  };
+  const TITLES = {pqrs:['Discoverys','Discovery de PQRS'],cobranza:['Discoverys','Discovery de Cobranza'],tutelas:['Discoverys','Discovery de Tutelas'],validar:['Validar Documento Discovery']};
   const ORDER = ['pqrs','cobranza','tutelas','validar'];
+  const PHRASES = {
+    pqrs:['¡Hola! Soy AXEL. Escríbale al agente una queja o un reclamo y vea cómo lo clasifica.','Pruebe: “Quiero radicar una petición por un cobro indebido”.','Cada PQRS queda trazada y medible, de principio a fin.'],
+    cobranza:['Soy AXEL. Simule ser un deudor y negocie con el agente.','Pruebe: “No puedo pagar esta semana, ¿qué opciones tengo?”.','La cobranza empática también recupera cartera.'],
+    tutelas:['Soy AXEL. Describa un caso y el agente lo orienta paso a paso.','Pruebe: “Me negaron un medicamento y quiero una tutela”.','Plazos y requisitos de cada tutela, siempre a la vista.'],
+    validar:['Soy AXEL. Cargue un documento y el agente lo valida por usted.','Pruebe subir una cédula o un certificado.','Menos revisión manual, más confianza en cada documento.']
+  };
 
   /* Sesión simulada */
   const setS = v=>{try{sessionStorage.setItem('axd_demo_user',v)}catch(e){}};
   const getS = ()=>{try{return sessionStorage.getItem('axd_demo_user')}catch(e){return null}};
   const clrS = ()=>{try{sessionStorage.removeItem('axd_demo_user')}catch(e){}};
-  function enter(email){
-    $('#whoName').textContent = email;
-    $('#avatar').textContent = (email[0]||'P').toUpperCase();
-    document.body.classList.add('in');
-  }
+  function enter(email){$('#whoName').textContent=email;$('#avatar').textContent=(email[0]||'P').toUpperCase();document.body.classList.add('in')}
   $('#loginForm').addEventListener('submit',e=>{
     e.preventDefault();
-    const email = $('#user').value.trim() || 'partner@demo.com';
-    const btn = $('#loginBtn');
-    btn.disabled = true;
-    btn.innerHTML = '<span class="spin"></span><span>Validando acceso…</span>';
-    setTimeout(()=>{
-      setS(email); enter(email);
-      btn.disabled = false;
-      btn.innerHTML = '<span>Ingresar al demo</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-    },900);
+    const email=$('#user').value.trim()||'partner@demo.com',btn=$('#loginBtn');
+    btn.disabled=true;btn.innerHTML='<span class="spin"></span><span>Validando acceso…</span>';
+    setTimeout(()=>{setS(email);enter(email);btn.disabled=false;
+      btn.innerHTML='<span>Ingresar al demo</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';},900);
   });
-  $('#logout').addEventListener('click',()=>{
-    clrS(); document.body.classList.remove('in','menu-open'); showWelcome();
+  $('#logout').addEventListener('click',()=>{clrS();document.body.classList.remove('in','menu-open');showWelcome()});
+  const s=getS();if(s)enter(s);
+
+  /* Construir paneles desde la plantilla */
+  const tpl=$('#tplPanel'),axelTpl=$('#tplAxel');
+  $$('.panel').forEach(p=>{
+    const k=p.dataset.panel;
+    p.appendChild(tpl.content.cloneNode(true));
+    $('.chip',p).textContent=p.dataset.chip;
+    $('h2',p).textContent=p.dataset.title;
+    $('.panel-head p',p).textContent=p.dataset.sub;
+    $('.agent',p).textContent=p.dataset.agent;
+    $('.mx',p).id='mindx-widget-f1b53f96-'+k;
+    $('.axel-slot',p).appendChild(axelTpl.content.cloneNode(true));
   });
-  const s = getS(); if(s) enter(s);
+  /* ids únicos de gradientes SVG: solo el primer robot los define, los demás los reutilizan (mismo documento) */
+  $$('.axel-slot').forEach((el,i)=>{if(i>0)$$('defs',el).forEach(d=>d.remove())});
+
+  /* Reloj del celular */
+  function tick(){const d=new Date(),t=d.getHours()+':'+String(d.getMinutes()).padStart(2,'0');$$('.clock').forEach(c=>c.textContent=t)}
+  tick();setInterval(tick,30000);
 
   /* Submenú */
-  const grp = $('#grpDiscovery'), btnD = $('#btnDiscovery');
-  btnD.addEventListener('click',()=>{
-    const open = !grp.classList.contains('open');
-    grp.classList.toggle('open',open);
-    btnD.classList.toggle('open',open);
-    btnD.setAttribute('aria-expanded',open);
-  });
+  const grp=$('#grpDiscovery'),btnD=$('#btnDiscovery');
+  btnD.addEventListener('click',()=>{const o=!grp.classList.contains('open');grp.classList.toggle('open',o);btnD.classList.toggle('open',o);btnD.setAttribute('aria-expanded',o)});
 
-  /* Widgets Mindx: uno por opción, render perezoso */
-  const rendered = {};
+  /* Widgets Mindx (render perezoso) */
+  const rendered={};
   function renderWidget(key){
-    if(rendered[key]) return;
-    const id = 'mindx-widget-f1b53f96-'+key;
-    const loader = $('.chat-loading', $('#'+id).parentElement);
-    let tries = 0;
+    if(rendered[key])return;
+    const id='mindx-widget-f1b53f96-'+key,loader=$('.chat-loading',$('#'+id).parentElement);
+    let tries=0;
     (function attempt(){
-      if(window.MindxChatWidget && typeof window.MindxChatWidget.render==='function'){
+      if(window.MindxChatWidget&&typeof window.MindxChatWidget.render==='function'){
         try{
-          window.MindxChatWidget.render({
-            id:id,
-            widgetId:'f1b53f96-af87-4220-855c-962faf01663f',
-            content:'web-chat',
-            initialMessage:'👋 ¡Hola! Bienvenido al canal de atención.'
-          });
-          rendered[key] = true;
-          setTimeout(()=>loader.classList.add('hide'),700);
-        }catch(err){ loader.textContent='No fue posible cargar el chat.'; console.error(err); }
-      }else if(tries++<60){ setTimeout(attempt,250); }
-      else{ loader.textContent='No fue posible cargar el chat. Verifique su conexión.'; }
+          window.MindxChatWidget.render({id:id,widgetId:'f1b53f96-af87-4220-855c-962faf01663f',content:'web-chat',initialMessage:'👋 ¡Hola! Bienvenido al canal de atención.'});
+          rendered[key]=true;setTimeout(()=>loader.classList.add('hide'),700);
+        }catch(err){loader.textContent='No fue posible cargar el chat.';console.error(err)}
+      }else if(tries++<60){setTimeout(attempt,250)}
+      else{loader.textContent='No fue posible cargar el chat. Verifique su conexión.'}
     })();
   }
 
+  /* AXEL: frases rotativas */
+  let phraseTimer=null,phraseIdx=0;
+  function startPhrases(key){
+    clearInterval(phraseTimer);phraseIdx=0;
+    const panel=$('.panel[data-panel="'+key+'"]'),msg=$('.msg',panel),bub=$('.bubble',panel);
+    const list=PHRASES[key];msg.textContent=list[0];
+    phraseTimer=setInterval(()=>{
+      bub.classList.add('swap');
+      setTimeout(()=>{phraseIdx=(phraseIdx+1)%list.length;msg.textContent=list[phraseIdx];bub.classList.remove('swap')},350);
+    },6500);
+  }
+
+  /* AXEL: los ojos siguen el cursor + salto al hacer clic */
+  document.addEventListener('pointermove',e=>{
+    const svg=$('.panel.show .axel');if(!svg)return;
+    const r=svg.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height*.25;
+    const dx=Math.max(-1,Math.min(1,(e.clientX-cx)/400)),dy=Math.max(-1,Math.min(1,(e.clientY-cy)/400));
+    svg.style.setProperty('--ex',(dx*9)+'px');svg.style.setProperty('--ey',(dy*7)+'px');
+  });
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('.axel');if(!a)return;
+    a.classList.remove('hop');void a.getBoundingClientRect();a.classList.add('hop');
+    setTimeout(()=>a.classList.remove('hop'),750);
+  });
+
   /* Navegación */
   function setCrumbs(key){
-    const p = key?TITLES[key]:null;
-    $('#crumbs').innerHTML = p
-      ? '<span>Inicio</span><span class="sep">/</span>'+p.map((x,i)=>i===p.length-1?'<b>'+x+'</b>':'<span>'+x+'</span><span class="sep">/</span>').join('')
-      : '<b>Inicio</b>';
+    const p=key?TITLES[key]:null;
+    $('#crumbs').innerHTML=p?'<span>Inicio</span><span class="sep">/</span>'+p.map((x,i)=>i===p.length-1?'<b>'+x+'</b>':'<span>'+x+'</span><span class="sep">/</span>').join(''):'<b>Inicio</b>';
   }
   function showWelcome(){
     $('#welcome').style.display='';
     $$('.panel').forEach(p=>p.classList.remove('show'));
     $$('.sub-item,#btnValidar').forEach(b=>b.classList.remove('active'));
-    grp.classList.remove('has-active');
-    setCrumbs(null);
+    grp.classList.remove('has-active');clearInterval(phraseTimer);setCrumbs(null);
   }
   function openChat(key){
     $('#welcome').style.display='none';
     $$('.panel').forEach(p=>p.classList.toggle('show',p.dataset.panel===key));
     $$('.sub-item').forEach(b=>b.classList.toggle('active',b.dataset.chat===key));
     $('#btnValidar').classList.toggle('active',key==='validar');
-    const inD = key!=='validar';
+    const inD=key!=='validar';
     grp.classList.toggle('has-active',inD);
-    if(inD){ grp.classList.add('open'); btnD.classList.add('open'); btnD.setAttribute('aria-expanded','true'); }
-    setCrumbs(key); renderWidget(key);
+    if(inD){grp.classList.add('open');btnD.classList.add('open');btnD.setAttribute('aria-expanded','true')}
+    setCrumbs(key);renderWidget(key);startPhrases(key);
     document.body.classList.remove('menu-open');
   }
   $$('[data-chat]').forEach(el=>el.addEventListener('click',()=>openChat(el.dataset.chat)));
 
-  /* Brillo que sigue al mouse en las tarjetas */
-  $$('.tile').forEach(t=>t.addEventListener('pointermove',e=>{
-    const r=t.getBoundingClientRect();
-    t.style.setProperty('--mx',(e.clientX-r.left)+'px');
-    t.style.setProperty('--my',(e.clientY-r.top)+'px');
-  }));
+  /* Brillo del mouse en tarjetas */
+  $$('.tile').forEach(t=>t.addEventListener('pointermove',e=>{const r=t.getBoundingClientRect();t.style.setProperty('--mx',(e.clientX-r.left)+'px');t.style.setProperty('--my',(e.clientY-r.top)+'px')}));
 
   /* Atajos 1-4 */
   document.addEventListener('keydown',e=>{
-    if(!document.body.classList.contains('in')) return;
-    if(e.target.closest('input,textarea,[contenteditable]')||e.metaKey||e.ctrlKey||e.altKey) return;
-    const i = parseInt(e.key,10);
-    if(i>=1 && i<=4) openChat(ORDER[i-1]);
-    if(e.key==='Escape') showWelcome();
+    if(!document.body.classList.contains('in'))return;
+    if(e.target.closest('input,textarea,[contenteditable]')||e.metaKey||e.ctrlKey||e.altKey)return;
+    const i=parseInt(e.key,10);
+    if(i>=1&&i<=4)openChat(ORDER[i-1]);
+    if(e.key==='Escape')showWelcome();
   });
 
   /* Menú móvil */
